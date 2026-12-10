@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>このガイドは、何のガイド？ | 要件定義ガイド・ガイド</title>
+<meta name="description" content="本を開く前に。誰が、何のために、どんな順番で書いた本なのかをつかみます。">
+<script>document.documentElement.classList.add('js');</script>
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body data-page="ch00">
+<a class="skip" href="#main">本文へ移動</a>
+<header class="topbar">
+  <a class="brand" href="index.html">要件定義ガイド・ガイド</a>
+  <span class="brand-sub">IPA『ユーザのための要件定義ガイド 第2版』の非公式・副読本</span>
+</header>
+<div class="layout">
+<details class="sitenav" open>
+  <summary>目次</summary>
+  <nav aria-label="サイト内の目次"><ol>
+<li><a href="index.html" data-slug="index" data-quizzes="0"><span class="nav-label">トップ</span><span class="nav-badge" data-badge></span></a></li>
+<li><a href="ch00.html" aria-current="page" data-slug="ch00" data-quizzes="4"><span class="nav-label">0　このガイドは何のガイド？</span><span class="nav-badge" data-badge></span></a></li>
+<li><a href="ch01.html" data-slug="ch01" data-quizzes="6"><span class="nav-label">1　背景：なぜ今、要件定義が大事？</span><span class="nav-badge" data-badge></span></a></li>
+<li><a href="ch02.html" data-slug="ch02" data-quizzes="5"><span class="nav-label">2　問題認識：立場ごとの心がまえ</span><span class="nav-badge" data-badge></span></a></li>
+<li><a href="ch03.html" data-slug="ch03" data-quizzes="5"><span class="nav-label">3　全体像：プロセスと用語</span><span class="nav-badge" data-badge></span></a></li>
+<li><a href="ch04.html" data-slug="ch04" data-quizzes="8"><span class="nav-label">4　ビジネス要求定義（BR）</span><span class="nav-badge" data-badge></span></a></li>
+<li><a href="ch05.html" data-slug="ch05" data-quizzes="4"><span class="nav-label">5　システム化要求定義（SR）</span><span class="nav-badge" data-badge></span></a></li>
+<li><a href="ch06.html" data-slug="ch06" data-quizzes="6"><span class="nav-label">6　要件定義マネジメント（RM）</span><span class="nav-badge" data-badge></span></a></li>
+<li><a href="ch07.html" data-slug="ch07" data-quizzes="4"><span class="nav-label">7　主要ドキュメント（DD）</span><span class="nav-badge" data-badge></span></a></li>
+<li><a href="review.html" data-slug="review" data-quizzes="13"><span class="nav-label">総まとめ：復習クイズ</span><span class="nav-badge" data-badge></span></a></li>
+<li><a href="glossary.html" data-slug="glossary" data-quizzes="0"><span class="nav-label">用語集</span><span class="nav-badge" data-badge></span></a></li>
+  </ol></nav>
+</details>
+<main id="main" class="content">
+<header class="page-head">
+<p class="kicker">はじめに</p>
+<h1>このガイドは、何のガイド？</h1>
+<p class="lead">本を開く前に。誰が、何のために、どんな順番で書いた本なのかをつかみます。</p>
+<div class="chips"><span class="chip">原典 はじめに（p.1〜14）</span><span class="chip">読む目安 約10分</span><span class="chip">クイズ 4問</span></div>
+<p class="page-progress" data-page-progress hidden></p>
+</header>
+<nav class="toc-local" aria-label="このページの内容"><strong>このページの内容</strong><ol>
+<li><a href="#one">一言でいうと</a></li><li><a href="#words">最初に覚える3つの言葉</a></li><li><a href="#why">なぜ作られたか</a></li><li><a href="#second">第2版で何が増えた？</a></li><li><a href="#map">原典の地図</a></li><li><a href="#use">使い方と、このサイトの読み方</a></li></ol></nav>
+
+<h2 id="one">一言でいうと</h2>
+<p>このガイドは、<strong>「システムを作ってもらう会社（ユーザ企業）が、作り始める前に『何を作るのか』を自分たちできちんと決めるための、実践の手引き」</strong>です。決める作業のことを<strong>要件定義</strong>といいます。</p>
+
+<aside class="callout eg"><div class="callout-title">たとえ話</div><p><strong>注文住宅</strong>でたとえます。家を建てる前に、あなた（施主）は「家族は何人で、どう暮らしたいか。予算はいくらか。台所は広くしたいか」を決めますよね。決めたことを図面や書類にして、大工さん（工務店）に渡します。この「<strong>何をどんな家にするか決めて、書面で合意する</strong>」までが要件定義です。</p>
+<p>ここが曖昧だと、建て始めてから「やっぱり部屋を増やしたい」「こんな間取りじゃ住めない」となり、やり直し（手戻り）で時間もお金も大きくムダになります。</p></aside>
+
+<aside class="callout kid"><div class="callout-title">中学生向けに言うと</div><p>要件定義とは、<strong>「作る前に、何をどう作るかをみんなで決めて紙に書くこと」</strong>です。文化祭の出し物で、準備を始める前に「何を売る？ 何人で担当？ 予算は？」を話し合うのと同じです。</p></aside>
+
+<h2 id="words">最初に覚える3つの言葉</h2>
+<div class="table-wrap"><table>
+<tr><th>言葉</th><th>意味</th><th>家のたとえ</th></tr>
+<tr><td><strong>ユーザ（企業）</strong></td><td>システムを使う、つまり<strong>注文する側</strong>の会社。経営層・業務部門・システム部門などを含む。</td><td>施主（家に住む人）</td></tr>
+<tr><td><strong>ベンダ（企業）</strong></td><td>システムを<strong>作る側</strong>のIT会社。</td><td>大工さん・工務店</td></tr>
+<tr><td><strong>ステークホルダ</strong></td><td>そのシステムに<strong>関わる・影響を受ける人すべて</strong>（利害関係者）。</td><td>家族、近所の人、銀行…</td></tr>
+</table></div>
+<p>本書のタイトルが「<strong>ユーザのための</strong>」なのは、<strong>要件定義の責任は注文する側にある</strong>、という立場だからです。ベンダに丸投げしても、「自分たちの仕事に本当に合うもの」はできません。</p>
+
+<h2 id="why">なぜ作られたのか（「はじめに」より）</h2>
+<aside class="callout src"><div class="callout-title">原典メモ</div><p>原典 p.4〜10「上流工程の強化に向けたIPAの取り組み」「デジタル時代の本格化」「改訂にあたって」</p></aside>
+<ol>
+<li><strong>上流工程の失敗が減らなかった。</strong>IPAは2006年に、経営者がシステム開発の「上流」に深く関わる大切さを発信しました。しかし10年以上たっても、上流（企画・要件定義）の不備によるプロジェクト失敗や運用後のトラブルは減ったとは言いがたい、と本書は述べています。</li>
+<li><strong>システムの影響が大きくなった。</strong>ITシステムがこれまで想像しなかった相手ともつながるようになり、問題が起きたときの影響が社会全体に広がるようになりました。</li>
+<li><strong>「守り」と「攻め」の両方が必要になった。</strong>会社の基幹業務を支える従来の「守り」の分野と、IoT・ビッグデータ・AIなどを使う「攻め」の分野。どちらも、要件定義の重要度が上がっています。</li>
+<li><strong>DX（デジタルトランスフォーメーション）の時代になった。</strong>新しいビジネスづくりと、古くなったシステムの作り直し。この2つに、要件定義が深く関わります。</li>
+</ol>
+<aside class="callout kid"><div class="callout-title">中学生向けに言うと</div><p>「上流工程」とは、川の上のほうで水の流れが決まるように、<strong>システム作りの最初のほうで、その後のすべてが決まる</strong>という意味です。最初のズレは、下流（作る・テストする段階）で何倍もの手間になって返ってきます。</p></aside>
+
+<details class="more"><summary>もう少し詳しく：「守り」と「攻め」、「基本領域」と「応用領域」</summary>
+<ul>
+<li><strong>守りの分野</strong>：会社の基幹業務に必要なデータの転送・蓄積・処理を担う、従来型のシステム。古くなって作り直しが必要になる例（レガシー化）が増えている。</li>
+<li><strong>攻めの分野</strong>：顧客とのつながりを重視し、IoT・ビッグデータ・AIなどを活用する新しい分野。使ってみて初めて本当の要求が分かることが多い。</li>
+<li>IPAはソフトウェア開発の取り組みを、守りも攻めも共通の<strong>「基本領域」</strong>（プロセス・ドキュメント・人・体制）と、基本領域を状況に合わせて選んで使う<strong>「応用領域」</strong>（攻めのイノベーション、守りのモダナイゼーション＝システム再構築）に整理しています。</li>
+<li>本書は<strong>基本領域</strong>の「要件定義」を扱う本です。攻め分野に特化した内容は含まれていません。再構築については、姉妹編『システム再構築を成功に導くユーザガイド』が別にあります。</li>
+</ul></details>
+
+<h2 id="second">第2版で何が増えた？</h2>
+<p>初版の公開後に寄せられた要望に応えて、第2版では大きく3つが加わりました（原典 p.10）。</p>
+<div class="table-wrap"><table>
+<tr><th>要望</th><th>第2版での対応</th><th>この副読本では</th></tr>
+<tr><td>業務上の要求を適切に分析して「ビジネス要求」として定義する手法がほしい</td><td>ビジネス要求定義を大幅に強化</td><td>第4章</td></tr>
+<tr><td>要件定義を進めるときのプロジェクトマネジメントの悩みに答えてほしい</td><td>要件定義マネジメントへ範囲を拡大</td><td>第6章</td></tr>
+<tr><td>実際にやった事例がほしい</td><td>事例（26件）を追加</td><td>各章の補足で触れる</td></tr>
+</table></div>
+<aside class="callout point"><div class="callout-title">勘どころ</div><p>本書の書き方の特徴は、<strong>「よく遭遇する問題」と「その解決の勘どころ」をペアで示す</strong>ことです。単に「何をするか」だけでなく、<strong>「どう考え、どう作るか、気をつける点は何か（HowTo）」</strong>まで書いてあります。この副読本でも、できるだけこのペア形式（困りごと → コツ）で紹介します。</p></aside>
+
+<h2 id="map">原典の地図（章構成）</h2>
+<aside class="callout src"><div class="callout-title">原典メモ</div><p>原典 p.11〜13「本ガイドの構成と想定読者」</p></aside>
+<div class="table-wrap"><table>
+<tr><th>章</th><th>何が書いてある？</th><th>この副読本</th></tr>
+<tr><td>第1章 背景</td><td>システム開発の現状と、要件定義をめぐる環境の変化</td><td><a href="ch01.html">第1章</a></td></tr>
+<tr><td>第2章 問題認識</td><td>立場別に意識すべきことと、問題と勘どころの一覧（俯瞰用）</td><td><a href="ch02.html">第2章</a></td></tr>
+<tr><td>第3章 全体像</td><td>要件定義の位置づけ・プロセス・ドキュメント・用語定義</td><td><a href="ch03.html">第3章</a></td></tr>
+<tr><td>第4章 BR</td><td>ビジネス要求定義の問題と勘どころ（獲得・分析・文書化）</td><td><a href="ch04.html">第4章</a></td></tr>
+<tr><td>第5章 SR</td><td>システム化要求定義の問題と勘どころ（仕様化・確認評価）</td><td><a href="ch05.html">第5章</a></td></tr>
+<tr><td>第6章 RM</td><td>要件定義マネジメントの問題と勘どころ（立上げ・計画・監視・終結）</td><td><a href="ch06.html">第6章</a></td></tr>
+<tr><td>第7章 DD</td><td>主要ドキュメントの作り方（記載項目・サンプル・留意事項）</td><td><a href="ch07.html">第7章</a></td></tr>
+<tr><td>おわりに／付録</td><td>共通フレームとの対応、機能要件の合意形成ガイド、CMMIとの関係、参考文献</td><td>（本サイトでは扱わない）</td></tr>
+</table></div>
+<aside class="callout warn"><div class="callout-title">つまずきポイント</div><p>原典の「想定読者」の表（図 始.6、p.13）は、章ごとに◎（主な読者）と○（読者）を示しています。自分の立場（経営層／業務部門／システム部門／プロジェクトマネージャー／ITベンダ）で、どの章が「主な読者向け」か、原典のp.13で確認してください。<strong>第2章は全員向け</strong>です。</p></aside>
+
+<h2 id="use">使い方と、このサイトの読み方</h2>
+<h3>原典が想定している使いどころ（p.12）</h3>
+<ul>
+<li>要件定義を<strong>やる前</strong>に、どんな場面でどんな問題が起きるのか全体像を知るための基礎知識として</li>
+<li>要件定義を<strong>計画する</strong>とき、より確かな計画を立てる参考として</li>
+<li>問題が<strong>起きたとき</strong>、実効性のある対策を考える参考として</li>
+</ul>
+<h3>このサイトの枠の見かた</h3>
+<aside class="callout kid"><div class="callout-title">中学生向けに言うと</div><p>難しい用語をやさしく言い換えた枠。</p></aside>
+<aside class="callout eg"><div class="callout-title">たとえ話</div><p>家づくりや学校生活などに置き換えた説明。</p></aside>
+<aside class="callout point"><div class="callout-title">勘どころ</div><p>原典が「ここがコツ」と強調している点。</p></aside>
+<aside class="callout warn"><div class="callout-title">つまずきポイント</div><p>勘違いしやすい点や、このサイトの限界の注意。</p></aside>
+<aside class="callout src"><div class="callout-title">原典メモ</div><p>原典のどこに書いてあるか（印刷ページ番号）。</p></aside>
+
+<section class="quiz" data-quiz>
+  <p class="q">このガイド（ユーザのための要件定義ガイド）が、いちばん想定している「主役」はだれですか？</p>
+  <ul class="choices">
+    <li>システムを作るベンダ企業が、お客さんに提案するための本</li>
+    <li data-correct>システムを注文する側のユーザ企業が、自分たちで「何を作るか」を決めるための本</li>
+    <li>プログラマーがコードを書くコツをまとめた本</li>
+    <li>経営者だけが読む、投資判断の本</li>
+  </ul>
+  <div class="explain">タイトルの「ユーザのための」が示すとおり、要件定義はシステムを使う当事者＝ユーザが自ら中心になって行うべきもの、という立場の本です（原典 p.10）。ベンダも支援役として読者に含まれますが、主役はユーザです。</div>
+</section>
+
+<section class="quiz" data-quiz>
+  <p class="q">注文住宅のたとえで、「要件定義」にいちばん近いのはどれ？</p>
+  <ul class="choices">
+    <li>大工さんが柱を立てる作業</li>
+    <li>完成した家の引っ越し作業</li>
+    <li data-correct>建て始める前に、どんな家にしたいかを決めて書類にし、大工さんと合意すること</li>
+    <li>家が完成したあとの定期点検</li>
+  </ul>
+  <div class="explain">要件定義は、作り始める「前」に、何を作るのかを決めて書面で関係者と合意する工程です。ここが曖昧だと、作り始めてからの手戻りが大きくなります。</div>
+</section>
+
+<section class="quiz" data-quiz>
+  <p class="q">第2版で強化された内容として、<strong>正しいものを2つ</strong>選んでください。</p>
+  <ul class="choices">
+    <li data-correct>ビジネス要求定義（業務の要求を分析して定義する手法）</li>
+    <li>プログラミング言語の文法解説</li>
+    <li data-correct>要件定義マネジメント（要件定義を進めるときのプロジェクト管理）</li>
+    <li>パソコンの選び方ガイド</li>
+  </ul>
+  <div class="explain">原典 p.10：「ビジネス要求定義の強化、要件定義マネジメントへのスコープの拡大、事例のさらなる追加」が改訂の中心です。</div>
+</section>
+
+<section class="quiz" data-quiz>
+  <p class="q">本書の記述スタイルの特徴は？</p>
+  <ul class="choices">
+    <li>用語を五十音順に並べた辞書スタイル</li>
+    <li data-correct>「よく遭遇する問題」と「解決のための勘どころ」をペアで示すスタイル</li>
+    <li>プログラムのソースコード例を中心にしたスタイル</li>
+    <li>法律の条文を引用して解説するスタイル</li>
+  </ul>
+  <div class="explain">本書は「何をするか」だけでなく、どう考えどう作るか（HowTo）を示すため、問題と勘どころをペアにしています（原典 p.10）。</div>
+</section>
+
+<div class="done-box"><button type="button" class="btn" data-done hidden>このページを読み終えた</button></div><nav class="pager" aria-label="前後のページ"><a class="pager-prev" href="index.html"><small>前へ</small>トップ</a><a class="pager-next" href="ch01.html"><small>次へ</small>1　背景：なぜ今、要件定義が大事？</a></nav>
+</main>
+</div>
+<footer class="site-footer">
+<p>このサイトは、独立行政法人情報処理推進機構（IPA）が公開する『ユーザのための要件定義ガイド 第2版』を読み進めるための<strong>非公式の副読本</strong>です。IPAとは関係がありません。内容はこのサイト作成者による要約・言い換えで、原典の記述と異なる場合があります。正確な内容は必ず<a href="https://www.ipa.go.jp/archive/publish/tn20191220.html">原典（IPAの公開ページ）</a>でご確認ください。文中の「p.◯◯」は原典に印刷されているページ番号です（PDFビューアでは＋11ページ目）。</p>
+</footer>
+<script src="assets/quiz.js" defer></script>
+</body>
+</html>

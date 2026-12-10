@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>総まとめ：全体の復習クイズ | 要件定義ガイド・ガイド</title>
+<meta name="description" content="ここまでの内容を横断して確かめます。まちがえたら、各問の解説にある章へ戻りましょう。">
+<script>document.documentElement.classList.add('js');</script>
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body data-page="review">
+<a class="skip" href="#main">本文へ移動</a>
+<header class="topbar">
+  <a class="brand" href="index.html">要件定義ガイド・ガイド</a>
+  <span class="brand-sub">IPA『ユーザのための要件定義ガイド 第2版』の非公式・副読本</span>
+</header>
+<div class="layout">
+<details class="sitenav" open>
+  <summary>目次</summary>
+  <nav aria-label="サイト内の目次"><ol>
+<li><a href="index.html" data-slug="index" data-quizzes="0"><span class="nav-label">トップ</span><span class="nav-badge" data-badge></span></a></li>
+<li><a href="ch00.html" data-slug="ch00" data-quizzes="4"><span class="nav-label">0　このガイドは何のガイド？</span><span class="nav-badge" data-badge></span></a></li>
+<li><a href="ch01.html" data-slug="ch01" data-quizzes="6"><span class="nav-label">1　背景：なぜ今、要件定義が大事？</span><span class="nav-badge" data-badge></span></a></li>
+<li><a href="ch02.html" data-slug="ch02" data-quizzes="5"><span class="nav-label">2　問題認識：立場ごとの心がまえ</span><span class="nav-badge" data-badge></span></a></li>
+<li><a href="ch03.html" data-slug="ch03" data-quizzes="5"><span class="nav-label">3　全体像：プロセスと用語</span><span class="nav-badge" data-badge></span></a></li>
+<li><a href="ch04.html" data-slug="ch04" data-quizzes="8"><span class="nav-label">4　ビジネス要求定義（BR）</span><span class="nav-badge" data-badge></span></a></li>
+<li><a href="ch05.html" data-slug="ch05" data-quizzes="4"><span class="nav-label">5　システム化要求定義（SR）</span><span class="nav-badge" data-badge></span></a></li>
+<li><a href="ch06.html" data-slug="ch06" data-quizzes="6"><span class="nav-label">6　要件定義マネジメント（RM）</span><span class="nav-badge" data-badge></span></a></li>
+<li><a href="ch07.html" data-slug="ch07" data-quizzes="4"><span class="nav-label">7　主要ドキュメント（DD）</span><span class="nav-badge" data-badge></span></a></li>
+<li><a href="review.html" aria-current="page" data-slug="review" data-quizzes="13"><span class="nav-label">総まとめ：復習クイズ</span><span class="nav-badge" data-badge></span></a></li>
+<li><a href="glossary.html" data-slug="glossary" data-quizzes="0"><span class="nav-label">用語集</span><span class="nav-badge" data-badge></span></a></li>
+  </ol></nav>
+</details>
+<main id="main" class="content">
+<header class="page-head">
+<p class="kicker">ふりかえり</p>
+<h1>総まとめ：全体の復習クイズ</h1>
+<p class="lead">ここまでの内容を横断して確かめます。まちがえたら、各問の解説にある章へ戻りましょう。</p>
+<div class="chips"><span class="chip">読む目安 約10分</span><span class="chip">クイズ 13問</span></div>
+<p class="page-progress" data-page-progress hidden></p>
+</header>
+<p>ここまでの内容を横断して確かめます。選択肢を押すとすぐ答えが出ます。複数選ぶ問題は「答え合わせ」を押してください。まちがえた問題は、解説にある章に戻って読み直しましょう。</p>
+
+<section class="quiz" data-quiz>
+  <p class="q">【第1章】開発プロジェクトが遅れる理由を調べた調査で、「要件定義の問題」はどのくらいを占めていましたか？</p>
+  <ul class="choices">
+    <li>10％未満</li>
+    <li>約2割</li>
+    <li data-correct>5割以上</li>
+    <li>全体の100％</li>
+  </ul>
+  <div class="explain">工期遅延の理由の50％以上が要件定義の問題でした（原典 p.23）。→ <a href="ch01.html#projects">第1章</a></div>
+</section>
+
+<section class="quiz" data-quiz>
+  <p class="q">【第1章】「非機能要求」に<strong>当てはまらない</strong>ものは？</p>
+  <ul class="choices">
+    <li>災害時にもサービスを止めない（事業継続）</li>
+    <li>個人情報を守る（セキュリティ）</li>
+    <li data-correct>商品を注文できる（注文機能）</li>
+    <li>画面の応答が3秒以内（性能）</li>
+  </ul>
+  <div class="explain">「注文できる」は機能要求（システムができること）です。性能・セキュリティ・事業継続などは非機能要求です。→ <a href="ch01.html#shift">第1章</a></div>
+</section>
+
+<section class="quiz" data-quiz>
+  <p class="q">【第2章】経営層の役割として、原典の考えに合うものは？</p>
+  <ul class="choices">
+    <li>要件定義はシステム部門に任せ、結果だけを受け取る</li>
+    <li data-correct>構想や目標を伝え、数字で確認できる目標を決め、積極的に要件定義に参画する</li>
+    <li>非機能要求は技術の話なので、経営は関与しない</li>
+    <li>要件定義の期間は、できるだけ短くすることを求める</li>
+  </ul>
+  <div class="explain">経営層の参画とリーダーシップが成功のカギ。非機能要求（事業継続やセキュリティ）も経営の要求です（原典 p.42〜43）。→ <a href="ch02.html#mgmt">第2章</a></div>
+</section>
+
+<section class="quiz" data-quiz>
+  <p class="q">【第3章】本ガイドが定義する「要件」とは？</p>
+  <ul class="choices">
+    <li>関係者が最初に口にした願い</li>
+    <li data-correct>要求を文書化・仕様化して、関係者と合意したもの</li>
+    <li>完成したプログラム</li>
+    <li>プロジェクトの予算</li>
+  </ul>
+  <div class="explain">原典 p.88。→ <a href="ch03.html#terms">第3章</a></div>
+</section>
+
+<section class="quiz" data-quiz>
+  <p class="q">【第3章】「書いた内容が、要求を抜け漏れなく・誤りなく満たしているか」を確認することを何と呼びますか？</p>
+  <ul class="choices">
+    <li data-correct>検証</li>
+    <li>妥当性確認</li>
+    <li>棄却</li>
+    <li>移行</li>
+  </ul>
+  <div class="explain">検証＝書いたものが要求を満たしているか。妥当性確認＝要求そのものが目的達成の手段として妥当か。→ <a href="ch03.html#terms">第3章</a></div>
+</section>
+
+<section class="quiz" data-quiz>
+  <p class="q">【第4章】「在庫を自動で数えるアプリを導入したい」という要望を、BRの考え方でとらえると？</p>
+  <ul class="choices">
+    <li>これは「目的」なので、そのまま実現すべき</li>
+    <li data-correct>これは「手段」の要求。何を達成したい（目的）のかを確認し、他の手段がないかも検討する</li>
+    <li>これは「問題」なので、なぜなぜ分析は不要</li>
+    <li>これは「ステークホルダ」の一種である</li>
+  </ul>
+  <div class="explain">「〜を実施したい」は手段の要求です。目的とのつながり（妥当性）と、他に良い手段がないか（十分性）を確かめます。→ <a href="ch04.html#idea">第4章</a></div>
+</section>
+
+<section class="quiz" data-quiz>
+  <p class="q">【第4章】優先順位の判断基準として、原典が挙げているものを<strong>3つ</strong>選んでください。</p>
+  <ul class="choices">
+    <li data-correct>必要性（法律対応・社会的責任など）</li>
+    <li>担当者の人気</li>
+    <li data-correct>費用（実現・運用にかかるお金）</li>
+    <li data-correct>新たな問題（実現したことで起きる別の問題）</li>
+    <li>提案した順番</li>
+  </ul>
+  <div class="explain">有効性・必要性・緊急性・費用・実現性・新たな問題の6つが基準です（p.142〜143）。→ <a href="ch04.html#br23">第4章</a></div>
+</section>
+
+<section class="quiz" data-quiz>
+  <p class="q">【第5章】文章の「あいまいさ」を減らす書き方として、<strong>適切な</strong>ものは？</p>
+  <ul class="choices">
+    <li>「高速に処理する」と書く</li>
+    <li>1つの文に、できるだけ多くの内容を詰め込む</li>
+    <li data-correct>「入力後1秒以内に応答する」のように数値で書く</li>
+    <li>話し言葉で書いて親しみやすくする</li>
+  </ul>
+  <div class="explain">形容詞・副詞は数値などで補います。一文一義、書き言葉で書くのも基本です（表5.1）。→ <a href="ch05.html#sr1">第5章</a></div>
+</section>
+
+<section class="quiz" data-quiz>
+  <p class="q">【第5章】インスペクションで、作成者が兼任<strong>できない</strong>役割は？</p>
+  <ul class="choices">
+    <li data-correct>説明役以外の役割（進行・まとめ役、記録役、レビューを行う役）</li>
+    <li>説明役</li>
+    <li>どの役も兼任してよい</li>
+    <li>どの役も兼任できない（説明役もできない）</li>
+  </ul>
+  <div class="explain">作成者は説明役以外を兼任できません。作成者の思い込みを排除するためです（原典 p.171〜172）。→ <a href="ch05.html#sr21">第5章</a></div>
+</section>
+
+<section class="quiz" data-quiz>
+  <p class="q">【第6章】要件定義を外部の会社に頼むときの契約について、原典の基本の考え方は？</p>
+  <ul class="choices">
+    <li>請負契約を基本にする</li>
+    <li data-correct>準委任契約を基本にし、ユーザ企業が主体で進める</li>
+    <li>契約はせず、口約束にする</li>
+    <li>どんな契約でも結果は同じ</li>
+  </ul>
+  <div class="explain">原典 p.276〜277。全工程を請負にした場合の換算欠陥率は0.62と最も高い結果でした。→ <a href="ch06.html#contract">第6章</a></div>
+</section>
+
+<section class="quiz" data-quiz>
+  <p class="q">【第6章】「トレーサビリティ」を確保するためにすることは？</p>
+  <ul class="choices">
+    <li>会議の議事録を捨てる</li>
+    <li data-correct>ビジネス要求とシステム化要求を台帳で管理し、関係を後で追跡できるようにする</li>
+    <li>ベンダの担当者を毎月交代させる</li>
+    <li>書類の枚数を減らす</li>
+  </ul>
+  <div class="explain">RM.3.6：要求事項を台帳管理し、ビジネス要求が変更されたらシステム化要求も台帳に基づいて漏れなく修正します（p.70）。→ <a href="ch06.html#rm3">第6章</a></div>
+</section>
+
+<section class="quiz" data-quiz>
+  <p class="q">【第6章】要件定義の終わりに「まだ決まらない要件」が残りそうなとき、原典の勧めは？</p>
+  <ul class="choices">
+    <li>気にせずに先へ進む</li>
+    <li data-correct>決まらないものを識別し、システム化しない場合の影響を評価して、扱いを決める。先送りする場合は基準・台帳・リスク監視を用意する</li>
+    <li>全部を即座に削除する</li>
+    <li>ベンダだけで決めてもらう</li>
+  </ul>
+  <div class="explain">RM.4.1・RM.4.2。→ <a href="ch06.html#rm4">第6章</a></div>
+</section>
+
+<section class="quiz" data-quiz>
+  <p class="q">【第7章】どの業務がどのデータを作成・参照・更新・削除するかを整理し、業務の抜け漏れや矛盾を見つける表は？</p>
+  <ul class="choices">
+    <li>状態遷移図</li>
+    <li data-correct>CRUD図</li>
+    <li>ビフォーアフター図</li>
+    <li>リッチピクチャ</li>
+  </ul>
+  <div class="explain">CRUD図（原典 7.11.1）。→ <a href="ch07.html#terms">第7章</a></div>
+</section>
+
+<h2>おつかれさまでした</h2>
+<p>ここまで読めたなら、原典の全体像は頭に入っています。次は、気になった章を原典PDFで開いて、<strong>事例（全26件）</strong>や<strong>サンプルドキュメント</strong>を読んでみてください。実際のプロジェクトでの具体例が載っています。</p>
+<p><a href="https://www.ipa.go.jp/archive/publish/tn20191220.html">原典（IPAの公開ページ）</a></p>
+
+<div class="done-box"><button type="button" class="btn" data-done hidden>このページを読み終えた</button></div><nav class="pager" aria-label="前後のページ"><a class="pager-prev" href="ch07.html"><small>前へ</small>7　主要ドキュメント（DD）</a><a class="pager-next" href="glossary.html"><small>次へ</small>用語集</a></nav>
+</main>
+</div>
+<footer class="site-footer">
+<p>このサイトは、独立行政法人情報処理推進機構（IPA）が公開する『ユーザのための要件定義ガイド 第2版』を読み進めるための<strong>非公式の副読本</strong>です。IPAとは関係がありません。内容はこのサイト作成者による要約・言い換えで、原典の記述と異なる場合があります。正確な内容は必ず<a href="https://www.ipa.go.jp/archive/publish/tn20191220.html">原典（IPAの公開ページ）</a>でご確認ください。文中の「p.◯◯」は原典に印刷されているページ番号です（PDFビューアでは＋11ページ目）。</p>
+</footer>
+<script src="assets/quiz.js" defer></script>
+</body>
+</html>

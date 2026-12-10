@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>問題認識：立場ごとの心がまえと「問題の地図」 | 要件定義ガイド・ガイド</title>
+<meta name="description" content="経営層・業務部門・システム部門・ベンダ企業、それぞれが意識すべきことと、本書全体の「問題カテゴリマップ」です。">
+<script>document.documentElement.classList.add('js');</script>
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body data-page="ch02">
+<a class="skip" href="#main">本文へ移動</a>
+<header class="topbar">
+  <a class="brand" href="index.html">要件定義ガイド・ガイド</a>
+  <span class="brand-sub">IPA『ユーザのための要件定義ガイド 第2版』の非公式・副読本</span>
+</header>
+<div class="layout">
+<details class="sitenav" open>
+  <summary>目次</summary>
+  <nav aria-label="サイト内の目次"><ol>
+<li><a href="index.html" data-slug="index" data-quizzes="0"><span class="nav-label">トップ</span><span class="nav-badge" data-badge></span></a></li>
+<li><a href="ch00.html" data-slug="ch00" data-quizzes="4"><span class="nav-label">0　このガイドは何のガイド？</span><span class="nav-badge" data-badge></span></a></li>
+<li><a href="ch01.html" data-slug="ch01" data-quizzes="6"><span class="nav-label">1　背景：なぜ今、要件定義が大事？</span><span class="nav-badge" data-badge></span></a></li>
+<li><a href="ch02.html" aria-current="page" data-slug="ch02" data-quizzes="5"><span class="nav-label">2　問題認識：立場ごとの心がまえ</span><span class="nav-badge" data-badge></span></a></li>
+<li><a href="ch03.html" data-slug="ch03" data-quizzes="5"><span class="nav-label">3　全体像：プロセスと用語</span><span class="nav-badge" data-badge></span></a></li>
+<li><a href="ch04.html" data-slug="ch04" data-quizzes="8"><span class="nav-label">4　ビジネス要求定義（BR）</span><span class="nav-badge" data-badge></span></a></li>
+<li><a href="ch05.html" data-slug="ch05" data-quizzes="4"><span class="nav-label">5　システム化要求定義（SR）</span><span class="nav-badge" data-badge></span></a></li>
+<li><a href="ch06.html" data-slug="ch06" data-quizzes="6"><span class="nav-label">6　要件定義マネジメント（RM）</span><span class="nav-badge" data-badge></span></a></li>
+<li><a href="ch07.html" data-slug="ch07" data-quizzes="4"><span class="nav-label">7　主要ドキュメント（DD）</span><span class="nav-badge" data-badge></span></a></li>
+<li><a href="review.html" data-slug="review" data-quizzes="13"><span class="nav-label">総まとめ：復習クイズ</span><span class="nav-badge" data-badge></span></a></li>
+<li><a href="glossary.html" data-slug="glossary" data-quizzes="0"><span class="nav-label">用語集</span><span class="nav-badge" data-badge></span></a></li>
+  </ol></nav>
+</details>
+<main id="main" class="content">
+<header class="page-head">
+<p class="kicker">第2章</p>
+<h1>問題認識：立場ごとの心がまえと「問題の地図」</h1>
+<p class="lead">経営層・業務部門・システム部門・ベンダ企業、それぞれが意識すべきことと、本書全体の「問題カテゴリマップ」です。</p>
+<div class="chips"><span class="chip">原典 第2章（p.41〜72）</span><span class="chip">読む目安 約15分</span><span class="chip">クイズ 5問</span></div>
+<p class="page-progress" data-page-progress hidden></p>
+</header>
+<aside class="callout point"><div class="callout-title">この章のひとこと</div><p>要件定義は一部の人だけの仕事ではありません。<strong>経営層・業務部門・システム部門・ベンダ企業</strong>がそれぞれ果たす役割があり、さらに本書は、要件定義で起きる問題を<strong>4つの大分類・約30の小分類（問題カテゴリマップ）</strong>に整理しています。この章は、本全体を俯瞰するための「地図」です。</p></aside>
+
+<nav class="toc-local" aria-label="このページの内容"><strong>このページの内容</strong><ol>
+<li><a href="#mgmt">経営層が意識すること</a></li><li><a href="#biz">業務部門が意識すること</a></li><li><a href="#sys">システム部門が意識すること</a></li><li><a href="#vendor">ベンダ企業が意識すること</a></li><li><a href="#problems">要件定義の問題と「問題カテゴリマップ」</a></li></ol></nav>
+
+<aside class="callout eg"><div class="callout-title">たとえ話</div><p>文化祭のクラス出し物で考えると、<strong>経営層＝学年主任や実行委員長</strong>（「何のためにやるのか」「予算はいくらか」を決める）、<strong>業務部門＝お店で実際に売る人たち</strong>、<strong>システム部門＝機材や会計の係</strong>、<strong>ベンダ＝外から手伝ってくれる業者さん</strong>、です。誰か1人が頑張っても、全員が自分の役割を果たさないと、当日にうまく回りません。</p></aside>
+
+<h2 id="mgmt">2.1.1 経営層が意識すること</h2>
+<aside class="callout src"><div class="callout-title">原典メモ</div><p>原典 p.42〜48（コラム3「システム化に際して経営者の果たすべき役割」p.47）</p></aside>
+<div class="cards">
+ <div class="card"><div class="card-head"><span>良き構想なくして、良き要件定義はない</span></div><div class="card-body"><p>要件定義は、構想・企画の結果をもとに行う工程です。ダメな構想の上で要件定義を頑張っても意味がありません。十分な予算と期間をとって構想を立て、<strong>要件定義の前に構想を確認</strong>し、不備があれば整える時間をとりましょう。</p></div></div>
+ <div class="card"><div class="card-head"><span>体制がシステム部門に偏っていないか</span></div><div class="card-body"><p>「システム開発はシステム部門の仕事」という固定観念を捨て、<strong>経営層・業務部門が主体的に参画</strong>することが欠かせません。</p></div></div>
+ <div class="card"><div class="card-head"><span>経営層の参画とリーダーシップ</span></div><div class="card-body"><p>現場は「今の作業のムダ・ムラ・ムリを直す」発想になりやすく、大きな変化を嫌う面があります。経営層が構想を伝え、<strong>数字で確認できる目標</strong>を決め、業務変革の権限を業務部門に渡すなど、強い意志を示す必要があります。経営層は社長だけを指さず、経営者の意を汲む企画担当スタッフが代わりに参画できる場合もあります。</p></div></div>
+ <div class="card"><div class="card-head"><span>非機能要求の重要性／十分な工期・工数</span></div><div class="card-body"><p>性能・事業継続・セキュリティは<strong>経営そのもの</strong>の要求。また、要件定義に割く工期は規模によらず全体の<strong>約2割強</strong>で、規模が大きいほど要件定義に回す工数の割合は小さくなる傾向があります。<strong>要件定義で気づいた修正は軽いが、工程が進むほど修正は重くなる</strong>ことを忘れないでください。</p></div></div>
+</div>
+<aside class="callout kid"><div class="callout-title">中学生向けに言うと</div><p>「プログラマーも準備してるから、設計で決めれば何とかなる。急ごう」と要件定義を打ち切るのは危険です。<strong>宿題を後回しにすると、あとで何倍もきつくなる</strong>のと同じです。</p></aside>
+
+<section class="quiz" data-quiz>
+  <p class="q">要件定義の工程で気づいた修正と、完成後に気づいた修正を比べると？</p>
+  <ul class="choices">
+    <li>どちらも同じくらいの手間</li>
+    <li>完成後に直すほうが、手間が少ない</li>
+    <li data-correct>工程が進むほど、直す手間は大きくなる</li>
+    <li>要件定義の修正が最も大変</li>
+  </ul>
+  <div class="explain">要件定義工程で気づいた修正の作業負荷は少ないが、設計、実装、総合テスト、稼働後と進むほど大きくなる、と原典は述べています（p.45）。だから最初にきちんと決める必要があります。</div>
+</section>
+
+<h2 id="biz">2.1.2 業務部門が意識すること</h2>
+<aside class="callout src"><div class="callout-title">原典メモ</div><p>原典 p.49〜51</p></aside>
+<ul>
+<li><strong>経営や業務に貢献する</strong>：システム投資の目的は「作れたか」ではなく「<strong>経営や業務にどれだけ貢献するか</strong>」。つまりシステム開発は、システム部門の問題ではなく業務部門の問題でもあります。</li>
+<li><strong>ビジネスプロセス改革</strong>：業務の流れが変わらないのに、システムだけ最新にしても意義は薄い。システムを「業務に対するサービス」として、業務の流れに組み込みます。</li>
+<li><strong>業務部門のリーダーシップ</strong>：どんなシステムを作り、どんな効果を引き出すかは業務部門の責任。要求仕様を示し、システムを検証する責任があります。</li>
+<li><strong>現行業務・システムの理解</strong>：使われていない機能や、想定外の使われ方がないか。開発前に数か月かけて「次期システムに何を期待するか」を整理する期間を設けるのが望ましい。</li>
+<li><strong>合意形成</strong>：関係者が他企業や消費者にまで広がっている。要求は衝突することもあり、利用部門は<strong>自部門だけでなく企業全体の利益</strong>を考える必要があります。</li>
+<li><strong>仕様変更に備えた予算確保</strong>：一度決めた仕様の変更は期間・費用に影響し、予算追加の交渉は大変です。あらかじめ<strong>予備の予算（コンティンジェンシー予備など）</strong>を確保しておく。原典が引用する調査では、仕様変更費は総開発費の平均で約9〜10％でした（p.51）。</li>
+</ul>
+<section class="quiz" data-quiz>
+  <p class="q">業務部門の心がまえとして、原典の考えに合うものは？</p>
+  <ul class="choices">
+    <li>システムのことはシステム部門の仕事なので、業務部門は完成後に使うだけでよい</li>
+    <li data-correct>どんなシステムでどんな効果を引き出すかは業務部門の責任。要求を示し、システムを検証する責任がある</li>
+    <li>現行業務の理解は、ベンダに全部任せればよい</li>
+    <li>仕様変更は起きないはずなので、予備予算は不要</li>
+  </ul>
+  <div class="explain">原典 p.49：システムは業務の一部であり、「どのようなシステムを作り、どんな効果を引き出すかは業務部門の責任」。要求仕様の提示責任とシステムの検証責任が重要です。仕様変更は現実には起きるので、予備予算を持つことも勧められています（p.51）。</div>
+</section>
+
+<h2 id="sys">2.1.3 システム部門が意識すること</h2>
+<aside class="callout src"><div class="callout-title">原典メモ</div><p>原典 p.52〜53</p></aside>
+<ul>
+<li><strong>既存システムの状況を明確に</strong>し、経営課題として経営層に認識してもらう（レガシー化は、動いているうちは経営問題に見えにくい）。</li>
+<li><strong>ベンダ企業の選定基準をはっきりさせる</strong>。「有名だから」「一番安いから」ではなく、自社の課題解決に本当に協力してくれる価値あるベンダを選ぶ。選ぶ責任はユーザ企業側にあります。</li>
+<li><strong>パラダイムシフト</strong>：業務部門の言うとおりに作る「御用聞き」ではなく、<strong>業務部門の触媒</strong>になってIT活用を提案する。</li>
+<li><strong>プロジェクトマネジメント</strong>：要件定義にも「計画立案」「実行・監視・コントロール」「評価・完了判断」が必要。第6章で詳しく扱います。</li>
+</ul>
+
+<h2 id="vendor">2.1.4 ベンダ企業が意識すること</h2>
+<aside class="callout src"><div class="callout-title">原典メモ</div><p>原典 p.54〜56</p></aside>
+<ul>
+<li><strong>要件定義の契約は準委任契約が基本</strong>で、ユーザ企業が主体。一括請負にすると問題が起きやすい（詳細は第6章 6.2.8）。</li>
+<li><strong>ユーザ企業の課題解決に貢献</strong>：お客様のビジネス課題を一緒に考え、要件定義の段階から業務部門を引っ張りながらIT活用を提案する。</li>
+<li><strong>見積りの誤りに注意</strong>：楽観的な見積り／作るものが決まっていない早すぎる見積り／目標（安くしたい）と見積りの混同／一度決めたら直さない見積り。見積りは時間がたつほど正確になるため、<strong>都度見直す</strong>のが正しい姿です。</li>
+<li><strong>要求仕様の凍結</strong>：要件定義の完了時点で仕様が固まる（凍結できる）よう、ユーザ・ベンダ双方が努力する。</li>
+</ul>
+<section class="quiz" data-quiz>
+  <p class="q">ベンダ企業に求められる姿として、原典に最も近いのは？</p>
+  <ul class="choices">
+    <li>言われたものを、言われた通りに作る</li>
+    <li>見積りは最初に1回出したら、あとは絶対に変えない</li>
+    <li data-correct>お客様の課題を一緒に考え、要件定義の段階からIT活用を提案する</li>
+    <li>要件定義には関わらず、設計から参加する</li>
+  </ul>
+  <div class="explain">ベンダも「ソリューション、ビジネス価値を提供する企業」へ変わる必要があり、要件定義に入って業務部門を引っ張りながらIT活用を提案する姿が理想とされています（p.54）。見積りは、情報が増えるたびに見直すべきです（p.55）。</div>
+</section>
+
+<h2 id="problems">2.2 要件定義の問題と「問題カテゴリマップ」</h2>
+<aside class="callout src"><div class="callout-title">原典メモ</div><p>原典 p.57〜72</p></aside>
+<p>本書は、ユーザ企業・ベンダ企業の委員が実際に経験した問題を持ち寄り、整理しました。その結果が次の「問題カテゴリマップ」（原典 図2.4）です。4つの大分類に分かれます。以下は、このサイトでの再整理です。</p>
+
+<div class="map">
+ <div class="grp br"><h4><span class="code">BR</span>ビジネス要求定義</h4><p class="small">なぜ・何のために作るのか（第4章）</p>
+ <ul><li>BR.1 獲得：現状把握／問題・課題の抽出／ゴールの抽出／手段の抽出</li><li>BR.2 分析：体系化／具体化／優先順位付け／交渉</li><li>BR.3 文書化</li></ul></div>
+ <div class="grp sr"><h4><span class="code">SR</span>システム化要求定義</h4><p class="small">システムは何をするのか（第5章）</p>
+ <ul><li>SR.1 仕様化</li><li>SR.2 確認・評価：検証／妥当性確認</li></ul></div>
+ <div class="grp rm"><h4><span class="code">RM</span>要件定義マネジメント</h4><p class="small">要件定義という仕事の運営（第6章）</p>
+ <ul><li>RM.1 立上げ：構想・企画の確認／ステークホルダの特定／オーナー選定</li><li>RM.2 計画立案：プロセス・スケジュール・費用・体制・品質・コミュニケーション・リスク・契約・管理計画</li><li>RM.3 監視・コントロール：要求量／スケジュール／品質／コミュニケーション／リスク／トレーサビリティ／投資効果</li><li>RM.4 終結：要求評価／完了判断</li></ul></div>
+ <div class="grp dd"><h4><span class="code">DD</span>文書記述</h4><p class="small">要件定義で作る書類（第7章）</p>
+ <ul><li>DD.1〜DD.13：ビジネスコンセプト／ステークホルダ／要求分析／データモデル／プロセスモデル／相互作用／コミュニケーション／各種一覧／インターフェース／データ定義／機能・データ整合性／非機能要求／運用・移行・総合テスト</li></ul></div>
+</div>
+
+<h3>問題の例（原典 p.57〜58のリストから）</h3>
+<div class="table-wrap"><table>
+<tr><th>よくある悩み</th><th>カテゴリ</th></tr>
+<tr><td>「現行の業務やシステムが分からない」</td><td>現状把握（BR.1.1）</td></tr>
+<tr><td>「真の問題が見つかっていない」</td><td>問題・課題の抽出（BR.1.2）</td></tr>
+<tr><td>「経営要求があいまい／経営に貢献しない」</td><td>ゴールの明確化（BR.1.3）</td></tr>
+<tr><td>「要求が膨らんで、捨てる判断ができない」</td><td>優先順位付け（BR.2.3）</td></tr>
+<tr><td>「成果物に抜け・漏れ・あいまいがある」</td><td>仕様化（SR.1）</td></tr>
+<tr><td>「要件定義の完了時期に、未決定の要求が残る」</td><td>要求評価（RM.4.1）</td></tr>
+<tr><td>「要件定義の契約形態がバラバラ」</td><td>契約（RM.2.8）</td></tr>
+<tr><td>「ドキュメント間の整合性がいつの間にか失われる」</td><td>トレーサビリティ（RM.3.6）</td></tr>
+</table></div>
+<aside class="callout warn"><div class="callout-title">つまずきポイント</div><p>原典は「初版では対象外としたマネジメント系の問題が多く抽出された」と述べています。つまり<strong>要件定義の失敗は、書類の書き方だけでなく、進め方・運営（マネジメント）の問題から起きることが多い</strong>のです。</p></aside>
+
+<section class="quiz" data-quiz>
+  <p class="q">問題カテゴリマップの4つの大分類として正しい組み合わせは？</p>
+  <ul class="choices">
+    <li>企画・設計・製造・テスト</li>
+    <li data-correct>ビジネス要求定義（BR）・システム化要求定義（SR）・要件定義マネジメント（RM）・文書記述（DD）</li>
+    <li>経営・業務・システム・ベンダ</li>
+    <li>機能要求・非機能要求・性能要求・運用要求</li>
+  </ul>
+  <div class="explain">原典 図2.4：BR（Business Requirements）、SR（System Requirements）、RM（Requirements Management）、DD（Documents Description）の4つです。</div>
+</section>
+
+<section class="quiz" data-quiz>
+  <p class="q">「ステークホルダが多くなり、要求が衝突して合意できない」という悩みは、主にどのカテゴリに関係しますか？</p>
+  <ul class="choices">
+    <li>DD（文書記述）だけ</li>
+    <li>SR.1（仕様化）だけ</li>
+    <li data-correct>BR.2.4（要求の交渉）や、RM.2.6／RM.3.4（コミュニケーション）</li>
+    <li>どのカテゴリにも関係しない</li>
+  </ul>
+  <div class="explain">要求の絞り込み・合意形成は、BR.2.4「要求の交渉」で扱います。さらに、普段のコミュニケーション計画と監視はRM.2.6・RM.3.4で扱われます（原典 p.63、67、69）。</div>
+</section>
+
+<div class="done-box"><button type="button" class="btn" data-done hidden>このページを読み終えた</button></div><nav class="pager" aria-label="前後のページ"><a class="pager-prev" href="ch01.html"><small>前へ</small>1　背景：なぜ今、要件定義が大事？</a><a class="pager-next" href="ch03.html"><small>次へ</small>3　全体像：プロセスと用語</a></nav>
+</main>
+</div>
+<footer class="site-footer">
+<p>このサイトは、独立行政法人情報処理推進機構（IPA）が公開する『ユーザのための要件定義ガイド 第2版』を読み進めるための<strong>非公式の副読本</strong>です。IPAとは関係がありません。内容はこのサイト作成者による要約・言い換えで、原典の記述と異なる場合があります。正確な内容は必ず<a href="https://www.ipa.go.jp/archive/publish/tn20191220.html">原典（IPAの公開ページ）</a>でご確認ください。文中の「p.◯◯」は原典に印刷されているページ番号です（PDFビューアでは＋11ページ目）。</p>
+</footer>
+<script src="assets/quiz.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>システム化要求定義（SR）：「システムは何をするのか」を正確に書く | 要件定義ガイド・ガイド</title>
+<meta name="description" content="ビジネス要求を、作る人に誤解なく伝わる仕様にします。あいまいな文章を排除し、レビューで確かめる方法です。">
+<script>document.documentElement.classList.add('js');</script>
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body data-page="ch05">
+<a class="skip" href="#main">本文へ移動</a>
+<header class="topbar">
+  <a class="brand" href="index.html">要件定義ガイド・ガイド</a>
+  <span class="brand-sub">IPA『ユーザのための要件定義ガイド 第2版』の非公式・副読本</span>
+</header>
+<div class="layout">
+<details class="sitenav" open>
+  <summary>目次</summary>
+  <nav aria-label="サイト内の目次"><ol>
+<li><a href="index.html" data-slug="index" data-quizzes="0"><span class="nav-label">トップ</span><span class="nav-badge" data-badge></span></a></li>
+<li><a href="ch00.html" data-slug="ch00" data-quizzes="4"><span class="nav-label">0　このガイドは何のガイド？</span><span class="nav-badge" data-badge></span></a></li>
+<li><a href="ch01.html" data-slug="ch01" data-quizzes="6"><span class="nav-label">1　背景：なぜ今、要件定義が大事？</span><span class="nav-badge" data-badge></span></a></li>
+<li><a href="ch02.html" data-slug="ch02" data-quizzes="5"><span class="nav-label">2　問題認識：立場ごとの心がまえ</span><span class="nav-badge" data-badge></span></a></li>
+<li><a href="ch03.html" data-slug="ch03" data-quizzes="5"><span class="nav-label">3　全体像：プロセスと用語</span><span class="nav-badge" data-badge></span></a></li>
+<li><a href="ch04.html" data-slug="ch04" data-quizzes="8"><span class="nav-label">4　ビジネス要求定義（BR）</span><span class="nav-badge" data-badge></span></a></li>
+<li><a href="ch05.html" aria-current="page" data-slug="ch05" data-quizzes="4"><span class="nav-label">5　システム化要求定義（SR）</span><span class="nav-badge" data-badge></span></a></li>
+<li><a href="ch06.html" data-slug="ch06" data-quizzes="6"><span class="nav-label">6　要件定義マネジメント（RM）</span><span class="nav-badge" data-badge></span></a></li>
+<li><a href="ch07.html" data-slug="ch07" data-quizzes="4"><span class="nav-label">7　主要ドキュメント（DD）</span><span class="nav-badge" data-badge></span></a></li>
+<li><a href="review.html" data-slug="review" data-quizzes="13"><span class="nav-label">総まとめ：復習クイズ</span><span class="nav-badge" data-badge></span></a></li>
+<li><a href="glossary.html" data-slug="glossary" data-quizzes="0"><span class="nav-label">用語集</span><span class="nav-badge" data-badge></span></a></li>
+  </ol></nav>
+</details>
+<main id="main" class="content">
+<header class="page-head">
+<p class="kicker">第5章</p>
+<h1>システム化要求定義（SR）：「システムは何をするのか」を正確に書く</h1>
+<p class="lead">ビジネス要求を、作る人に誤解なく伝わる仕様にします。あいまいな文章を排除し、レビューで確かめる方法です。</p>
+<div class="chips"><span class="chip">原典 第5章（p.157〜188）</span><span class="chip">読む目安 約15分</span><span class="chip">クイズ 4問</span></div>
+<p class="page-progress" data-page-progress hidden></p>
+</header>
+<aside class="callout point"><div class="callout-title">この章のひとこと</div><p>システム化要求定義（SR）は、BRで決めた「何のために」を、<strong>「システムは何をするのか」という仕様</strong>に落とし込む仕事です。ポイントは3つ。①書類の全体像と関連をつかむ、②<strong>文章のあいまいさを消す</strong>、③<strong>レビューで確かめる</strong>（書き方の確認＝検証、業務部門による目的に合っているかの確認＝妥当性確認）。</p></aside>
+
+<nav class="toc-local" aria-label="このページの内容"><strong>このページの内容</strong><ol>
+<li><a href="#sr1">5.1 システム化要求の仕様化（SR.1）</a></li><li><a href="#sr21">5.2.1 検証（SR.2.1）：組織的なレビュー</a></li><li><a href="#sr22">5.2.2 妥当性確認（SR.2.2）：業務部門に分かるように</a></li><li><a href="#list">問題と勘どころ 早見表</a></li></ol></nav>
+
+<h2 id="sr1">5.1 システム化要求の仕様化（SR.1）</h2>
+<aside class="callout src"><div class="callout-title">原典メモ</div><p>原典 p.159〜168（事例3 p.165）</p></aside>
+
+<h3>(1) 書類の全体像・関連を明確にする　<span class="ref">p.159</span></h3>
+<div class="cards"><div class="card"><div class="card-head"><span>書類同士が食い違う</span><span class="code">SR.1.1</span></div><div class="card-body">
+<div class="trouble"><b>困りごと</b>要件定義で作る書類の全体像を理解していないため、書類間で不整合が起きる。</div>
+<div class="tips"><b>勘どころ</b>要件定義で作る主な書類とその関係を示す<strong>成果物関連図</strong>（原典 図5.2）で、どの書類がどの書類とつながるかを理解する。成果物を取捨選択し、書く細かさ（粒度）を決めるときは、第6章 RM.2.1 の勘どころを参照する。</div></div></div></div>
+
+<h3>(2) 文章のあいまいさを排除し、要求を正しく伝える　<span class="ref">p.161</span></h3>
+<p>要件定義の結果は<strong>文書にして後工程に渡す</strong>ので、文章があいまいだと、そのまま<strong>仕様漏れ・仕様誤り</strong>になります。原典は次の連鎖を警告しています。</p>
+<div class="flow">
+  <div class="step"><b>文章があいまい</b></div><div class="arrow">→</div>
+  <div class="step"><b>設計でレビュー指摘が多発</b>設計期間が延びる</div><div class="arrow">→</div>
+  <div class="step"><b>利用部門のテストで指摘が多発</b>要件定義までさかのぼる手戻り</div><div class="arrow">→</div>
+  <div class="step"><b>稼働後に漏れ・誤りが発覚</b>業務に支障、期待した投資効果が出ない</div>
+</div>
+<aside class="callout kid"><div class="callout-title">中学生向けに言うと</div><p>「いい感じに動く画面にしてね」と友だちに頼まれて作ったら、「そういう意味じゃなかった」と言われる——文章の<strong>読み方が人によって違う</strong>と、こうなります。書く人は、読む人が1通りにしか読めないように書く責任があります。</p></aside>
+
+<h4>要件定義文書の書き方：主な注意点（原典 表5.1）</h4>
+<div class="table-wrap"><table>
+<tr><th>注意</th><th>やさしく言うと</th></tr>
+<tr><td>抽象的な単語は定義して使う</td><td>「○○管理」のような言葉は、何をすることか決めておく。社内用語は一覧にして揃える</td></tr>
+<tr><td>短文主義・一文一義</td><td>1つの文には1つのことだけ。平均40文字くらいが読みやすい。長くても200文字以内</td></tr>
+<tr><td>単文を基本にする</td><td>「AはBである。」の形が基本。「〜であり、〜で、〜ため…」とつなげず、文を分ける</td></tr>
+<tr><td>「である調」で統一</td><td>「です・ます」「体言止め」を混ぜない</td></tr>
+<tr><td>箇条書き・表・図にする</td><td>書けるものは箇条書き、表にできるものは表、図やイラストでも伝える</td></tr>
+<tr><td>数式で書く</td><td>「以上・未満」などは、記号（≧、＜）で書くと誤解が減る</td></tr>
+<tr><td>形容詞・副詞は数字で補う</td><td>「大量の容量」→「100GB以上」、「高速に動く」→「入力後1秒以内に応答」</td></tr>
+</table></div>
+<details class="more"><summary>もっと：助詞の注意と、話し言葉を書かない（p.163〜164）</summary>
+<ul>
+<li>「は」「が」「の」「を」「に」「まで」を<strong>連続させない</strong>（例：「進捗会議が時間が来るまで続いた」→「進捗会議は時間が来るまで続いた」）。</li>
+<li><strong>接続助詞の「が」は使わない</strong>。「共存・時間の経過・補足・対比」など複数の意味があり、読み手に意味の選択を迫るため。</li>
+<li>書く文書では<strong>話し言葉（口頭言語）を使わない</strong>（「やっぱり」→「やはり」、「でも」→「しかし」、「ちゃんと」→「きちんと」）。</li>
+<li>文章の書き方のルールを<strong>あらかじめ決めて周知</strong>してから要件定義書を作ると、あいまいさの排除に効果があります。</li>
+</ul></details>
+<aside class="callout src"><div class="callout-title">原典メモ</div><p>事例3「図表を使った記述による要件定義文章の品質向上」（p.165）：文章だけでなく、図表を使って記述する工夫の事例です。</p></aside>
+
+<section class="quiz" data-quiz>
+  <p class="q">次の文のうち、要件定義の文章として、いちばんあいまいさが少ないものは？</p>
+  <ul class="choices">
+    <li>画面はできるだけ速く表示されるようにする</li>
+    <li>大量のデータを扱えるようにする</li>
+    <li data-correct>検索ボタンを押してから3秒以内に、結果の一覧を表示する</li>
+    <li>使いやすい画面にする</li>
+  </ul>
+  <div class="explain">「速く」「大量」「使いやすい」は人によって基準が違う形容詞・副詞です。原典は、形容詞・副詞を使う場合は、数値などで補足する（例：「入力後1秒以内に応答がある」）よう勧めています（表5.1）。</div>
+</section>
+
+<section class="quiz" data-quiz>
+  <p class="q">要件定義の文章の書き方として、原典の方針に<strong>合わない</strong>ものを選んでください。</p>
+  <ul class="choices">
+    <li>1つの文には1つのことだけを書く（一文一義）</li>
+    <li>表や箇条書き、図で表現できるものはそうする</li>
+    <li data-correct>読みやすさのため、話し言葉（「でも」「やっぱり」）を混ぜて書く</li>
+    <li>文体は「である調」に統一する</li>
+  </ul>
+  <div class="explain">書く文書では話し言葉（口頭言語）を使わず、書き言葉に統一します（「でも」→「しかし」、「やっぱり」→「やはり」）。文体の混在も避けます（原典 p.162〜164）。</div>
+</section>
+
+<h2 id="sr21">5.2.1 検証（SR.2.1）：組織的なレビューをする</h2>
+<aside class="callout src"><div class="callout-title">原典メモ</div><p>原典 p.169〜184（事例4 p.174、事例5 p.177）</p></aside>
+<div class="cards"><div class="card"><div class="card-head"><span>記述の誤りを見つけきれない</span><span class="code">SR.2.1</span></div><div class="card-body">
+<div class="trouble"><b>困りごと</b>後工程で要件定義書を直すはめになり、手戻りが発生する。</div>
+<div class="tips"><b>勘どころ</b>要件定義の内容は広いので、抜け漏れを完全に防ぐのは難しい。しかし、過去の案件や類似システムから<strong>不具合が入り込みやすい観点を整理（レビュー観点）</strong>し、<strong>レビューの体制・やり方を定義して</strong>行えば、抑えることができる。組織の成熟度やメンバーの経験に合ったレビュー手法を選び、結果をもとにレビューの進め方自体も改善していく。</div></div></div></div>
+<p>レビュー手法には、アドホック・レビュー（非公式）からピア・レビュー、ウォークスルー、チーム・レビュー、そして<strong>インスペクション</strong>まで種類があります。インスペクションは、<strong>最も厳格で公式な手法</strong>で、実施コストは高いものの<strong>欠陥の発見に最も効果が高い</strong>と言われます。</p>
+<details class="more"><summary>インスペクションの進め方：役割とコツ（p.170〜172）</summary>
+<ul>
+<li>手順は一般に<strong>7つの段階</strong>で進みます（原典 図5.6）。</li>
+<li>役割は<strong>5つ</strong>：進行・まとめ役、レビューを行う役、説明役、記録役、作成者。<strong>作成者は、説明役以外を兼ねない</strong>（作成者の思い込みを排除するため）。記録役と進行役の兼任も避ける。</li>
+<li>レビューする人数は経験則として<strong>3〜4名</strong>まで。</li>
+<li>ビジネスの目的・施策をメンバー間で<strong>共有</strong>してから始める。</li>
+<li><strong>チェックリスト</strong>を用意し、誤字・形式の不整合など一目で分かる欠陥は、事前の単独チェックで見つけておく。</li>
+</ul></details>
+<aside class="callout kid"><div class="callout-title">中学生向けに言うと</div><p>先生に出す前に、友だち数人で作文を読み合って「ここ、意味が2通りに取れるよ」と指摘し合うのが<strong>レビュー</strong>です。インスペクションは、それを「役割と手順を決めて」本格的に行うもの。ただし、書いた本人が「説明係」以外もやると、自分のミスに気づきにくいのでNGです。</p></aside>
+
+<section class="quiz" data-quiz>
+  <p class="q">インスペクションについて、正しい説明はどれ？</p>
+  <ul class="choices">
+    <li>最も非公式で、準備がいらないレビュー手法</li>
+    <li>作成者が、進行役も記録役も兼ねるのがよい</li>
+    <li data-correct>最も厳格で公式な手法で、コストは高いが欠陥の発見に最も効果が高いと言われる</li>
+    <li>文体や表現の良し悪しを検査することが主な目的</li>
+  </ul>
+  <div class="explain">原典 p.170：インスペクションはANSI/IEEE標準で定義された最も厳格で公式なレビュー手法。他より実施コストは高いが、欠陥の発見に最も効果が高いとされます。表現の良し悪しや文体の検査は目的に含みません。作成者は説明役以外を兼任できません（p.171〜172）。</div>
+</section>
+
+<h2 id="sr22">5.2.2 妥当性確認（SR.2.2）：業務部門に分かるように</h2>
+<aside class="callout src"><div class="callout-title">原典メモ</div><p>原典 p.185〜188</p></aside>
+<div class="cards"><div class="card"><div class="card-head"><span>業務部門が、システム化要求の妥当性を確認できない</span><span class="code">SR.2.2</span></div><div class="card-body">
+<div class="trouble"><b>困りごと</b>システム部門やベンダが作った専門的なドキュメントを、業務部門が分からない・レビューできない。ビジネス要求がシステム仕様に反映されているか確かめられない。</div>
+<div class="tips"><b>勘どころ</b><strong>ビジネス要求がシステム化要求にどう反映されているかが相手に伝わるよう、レビュー対象物を作る</strong>。専門的な技法で書いた書類は、ITに不慣れな人には判断できません。<strong>実業務と照らし合わせた図表を補助資料として作り、それをもとにレビュー</strong>する。反映の確認を怠ると、稼働後に期待したビジネス効果が出ません。</div></div></div></div>
+<p>原典は「概念データモデル（ER図）」を例に、次のような工夫を紹介しています。</p>
+<ul>
+<li>業務部門に<strong>ヒアリングしながら</strong>、ホワイトボードなどに描いて見せつつ作る</li>
+<li>モデルそのものでなく、<strong>絵で表した補助説明資料</strong>で確認する（例：1回の注文を複数のトラックに小分けして積む処理があるか、量が少ないとき小型トラックに切り替える運用が認められているか、を絵で示す）</li>
+<li>構造を<strong>実際の値（インスタンス）</strong>で表して確認する</li>
+</ul>
+<aside class="callout warn"><div class="callout-title">つまずきポイント</div><p><strong>検証</strong>は「書き方が正しいか」を作る側の目で確認、<strong>妥当性確認</strong>は「業務や目的に合っているか」を業務部門を巻き込んで確認します。ここがうまくいかないと、<strong>きれいに書けているのに使えないシステム</strong>になります。</p></aside>
+
+<section class="quiz" data-quiz>
+  <p class="q">システム部門が作った専門的なドキュメントを業務部門がレビューできないとき、原典が勧める対策は？</p>
+  <ul class="choices">
+    <li>業務部門に専門技法を勉強してもらってから、同じ書類でレビューする</li>
+    <li>業務部門のレビューは省略し、ベンダだけで確認する</li>
+    <li data-correct>実業務と照らし合わせた図表などの補助資料を作り、それをもとにレビューする</li>
+    <li>書類の枚数をなるべく増やして、安心してもらう</li>
+  </ul>
+  <div class="explain">原典 p.185：ITに馴染みの薄い業務部門には専門的な技法の書類で妥当性を確認するのは難しい。そこで実業務と照らし合わせた図表を補助資料として作り、それをベースにレビューするとよい、とされています。</div>
+</section>
+
+<h2 id="list">問題と勘どころ 早見表</h2>
+<div class="table-wrap"><table>
+<tr><th>区分</th><th>悩み</th><th>キーワード</th><th>原典</th></tr>
+<tr><td>SR.1.1 仕様化（全体像）</td><td>書類の全体像が分からず、書類間が不整合</td><td>成果物関連図</td><td class="ref">p.159</td></tr>
+<tr><td>SR.1.1 仕様化（文章）</td><td>文章に抜け・漏れ・あいまいがある</td><td>正確な日本語表現、記述規約</td><td class="ref">p.161</td></tr>
+<tr><td>SR.2.1 検証</td><td>記述の誤りを見つけきれない</td><td>レビュー観点・体制・手法（インスペクション）</td><td class="ref">p.169</td></tr>
+<tr><td>SR.2.2 妥当性確認</td><td>業務部門が妥当性を確認できない</td><td>補助資料・業務と照らした図表</td><td class="ref">p.185</td></tr>
+</table></div>
+
+<div class="done-box"><button type="button" class="btn" data-done hidden>このページを読み終えた</button></div><nav class="pager" aria-label="前後のページ"><a class="pager-prev" href="ch04.html"><small>前へ</small>4　ビジネス要求定義（BR）</a><a class="pager-next" href="ch06.html"><small>次へ</small>6　要件定義マネジメント（RM）</a></nav>
+</main>
+</div>
+<footer class="site-footer">
+<p>このサイトは、独立行政法人情報処理推進機構（IPA）が公開する『ユーザのための要件定義ガイド 第2版』を読み進めるための<strong>非公式の副読本</strong>です。IPAとは関係がありません。内容はこのサイト作成者による要約・言い換えで、原典の記述と異なる場合があります。正確な内容は必ず<a href="https://www.ipa.go.jp/archive/publish/tn20191220.html">原典（IPAの公開ページ）</a>でご確認ください。文中の「p.◯◯」は原典に印刷されているページ番号です（PDFビューアでは＋11ページ目）。</p>
+</footer>
+<script src="assets/quiz.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ビジネス要求定義（BR）：「何のために作るのか」を固める | 要件定義ガイド・ガイド</title>
+<meta name="description" content="現状を知り、本当の問題を見つけ、ゴールを決め、要求に優先順位を付けて合意するまで。本書でいちばん分量の多い章の道案内です。">
+<script>document.documentElement.classList.add('js');</script>
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body data-page="ch04">
+<a class="skip" href="#main">本文へ移動</a>
+<header class="topbar">
+  <a class="brand" href="index.html">要件定義ガイド・ガイド</a>
+  <span class="brand-sub">IPA『ユーザのための要件定義ガイド 第2版』の非公式・副読本</span>
+</header>
+<div class="layout">
+<details class="sitenav" open>
+  <summary>目次</summary>
+  <nav aria-label="サイト内の目次"><ol>
+<li><a href="index.html" data-slug="index" data-quizzes="0"><span class="nav-label">トップ</span><span class="nav-badge" data-badge></span></a></li>
+<li><a href="ch00.html" data-slug="ch00" data-quizzes="4"><span class="nav-label">0　このガイドは何のガイド？</span><span class="nav-badge" data-badge></span></a></li>
+<li><a href="ch01.html" data-slug="ch01" data-quizzes="6"><span class="nav-label">1　背景：なぜ今、要件定義が大事？</span><span class="nav-badge" data-badge></span></a></li>
+<li><a href="ch02.html" data-slug="ch02" data-quizzes="5"><span class="nav-label">2　問題認識：立場ごとの心がまえ</span><span class="nav-badge" data-badge></span></a></li>
+<li><a href="ch03.html" data-slug="ch03" data-quizzes="5"><span class="nav-label">3　全体像：プロセスと用語</span><span class="nav-badge" data-badge></span></a></li>
+<li><a href="ch04.html" aria-current="page" data-slug="ch04" data-quizzes="8"><span class="nav-label">4　ビジネス要求定義（BR）</span><span class="nav-badge" data-badge></span></a></li>
+<li><a href="ch05.html" data-slug="ch05" data-quizzes="4"><span class="nav-label">5　システム化要求定義（SR）</span><span class="nav-badge" data-badge></span></a></li>
+<li><a href="ch06.html" data-slug="ch06" data-quizzes="6"><span class="nav-label">6　要件定義マネジメント（RM）</span><span class="nav-badge" data-badge></span></a></li>
+<li><a href="ch07.html" data-slug="ch07" data-quizzes="4"><span class="nav-label">7　主要ドキュメント（DD）</span><span class="nav-badge" data-badge></span></a></li>
+<li><a href="review.html" data-slug="review" data-quizzes="13"><span class="nav-label">総まとめ：復習クイズ</span><span class="nav-badge" data-badge></span></a></li>
+<li><a href="glossary.html" data-slug="glossary" data-quizzes="0"><span class="nav-label">用語集</span><span class="nav-badge" data-badge></span></a></li>
+  </ol></nav>
+</details>
+<main id="main" class="content">
+<header class="page-head">
+<p class="kicker">第4章</p>
+<h1>ビジネス要求定義（BR）：「何のために作るのか」を固める</h1>
+<p class="lead">現状を知り、本当の問題を見つけ、ゴールを決め、要求に優先順位を付けて合意するまで。本書でいちばん分量の多い章の道案内です。</p>
+<div class="chips"><span class="chip">原典 第4章（p.89〜156）</span><span class="chip">読む目安 約25分</span><span class="chip">クイズ 8問</span></div>
+<p class="page-progress" data-page-progress hidden></p>
+</header>
+<aside class="callout point"><div class="callout-title">この章のひとこと</div><p>ビジネス要求定義（BR）の仕事は、<strong>「なぜ作るのか」「何を達成したいのか」</strong>を、経営の目的から現場の手段までひとつながりにして、関係者と合意することです。順番は <strong>①獲得（現状→問題→ゴール→手段）→ ②分析（整理→具体化→優先順位→交渉）→ ③文書化</strong>。</p></aside>
+
+<nav class="toc-local" aria-label="このページの内容"><strong>このページの内容</strong><ol>
+<li><a href="#idea">BRの考え方：問題 → 課題 → 目的 → 手段</a></li><li><a href="#get">4.1 ビジネス要求の獲得</a></li><li><a href="#analyze">4.2 ビジネス要求の分析</a></li><li><a href="#doc">4.3 文書化</a></li><li><a href="#list">問題と勘どころ一覧（早見表）</a></li></ol></nav>
+
+<h2 id="idea">BRの考え方：問題 → 課題 → 目的 → 手段</h2>
+<p>この章を読むカギは、4つの言葉の関係です。原典（p.104〜105）の定義を、やさしく言い換えます。</p>
+<div class="flow">
+  <div class="step"><b>問題・ニーズ</b>「あるべき姿」と現状の<strong>負のギャップ</strong>（事実）／市場などの要望</div><div class="arrow">→</div>
+  <div class="step"><b>課題</b>問題を解決するために<strong>何をすべきか</strong>（解決すべきテーマ）</div><div class="arrow">→</div>
+  <div class="step"><b>目的・目標</b>課題を解決して<strong>達成したいこと</strong>（ゴール）</div><div class="arrow">→</div>
+  <div class="step hl"><b>手段 ＝ 要求</b>ゴールに届くための<strong>やり方</strong>（業務の変更、システム化…）</div>
+</div>
+<aside class="callout eg"><div class="callout-title">たとえ話</div><p>問題：「部活の道具の貸し出し記録がノートで、探すのに毎回10分かかる」（事実）。課題：「記録を素早く探せるようにする」（解決テーマ）。目的：「練習時間を増やす」。手段：「スマホで記録・検索できるようにする」。<br>ここで「スマホアプリがほしい」は<strong>手段</strong>です。目的を忘れて手段（アプリ）だけ議論すると、本当に効果があるのか分からなくなります。</p></aside>
+<aside class="callout warn"><div class="callout-title">つまずきポイント</div><p>要件定義がうまくいかない大きな理由は、<strong>「手段」の話ばかりが盛り上がり、「目的」が置き去りになる</strong>ことです。操作性の要望（「こんな機能がほしい」）が山ほど出てくるのに、経営の目的・目標と結びついていない、というパターンがよくあります（原典 p.107）。</p></aside>
+
+<h2 id="get">4.1 ビジネス要求の獲得（BR.1）</h2>
+<aside class="callout src"><div class="callout-title">原典メモ</div><p>原典 p.91〜117</p></aside>
+
+<h3 id="br11">4.1.1 現状の把握（BR.1.1）　<span class="ref">p.91</span></h3>
+<div class="cards"><div class="card"><div class="card-head"><span>現行の業務・システムが分からない</span><span class="code">BR.1.1</span></div><div class="card-body">
+<div class="trouble"><b>困りごと</b>古いドキュメントは使えず、業務に詳しい人も減り、複雑すぎて理解しづらい。</div>
+<div class="tips"><b>勘どころ（5つ）</b><ol>
+<li><strong>動いているシステムから可視化</strong>する（システムは業務の写し鏡。実際の動きを見る）</li>
+<li><strong>全体像</strong>を、精通者でなくても理解できる形で俯瞰的にまとめる</li>
+<li>担当者の頭の中にしかない情報を、<strong>聞き取りなどで再学習</strong>する</li>
+<li>社内に<strong>埋もれている既存資料</strong>（説明資料・規程など）を探して活用する</li>
+<li>集めた情報を<strong>実態と照らし合わせて</strong>確かめる</li>
+</ol></div>
+<p class="small">もう1つの悩み「分析した本人しか内容が分からない」には、<strong>プロジェクト全員で共通認識をつくるプロセス</strong>を回すこと、そして<strong>稼働後の運用人材の育成も要件定義から始める</strong>ことがコツ（p.100）。</p>
+</div></div></div>
+
+<h3 id="br12">4.1.2 問題・課題の抽出（BR.1.2）　<span class="ref">p.101</span></h3>
+<div class="cards"><div class="card"><div class="card-head"><span>ステークホルダを見誤る／真の問題が出てこない</span><span class="code">BR.1.2</span></div><div class="card-body">
+<div class="trouble"><b>困りごと</b>必要な人から話を聞けていない。細かい問題が山ほど出て収拾がつかない。</div>
+<div class="tips"><b>勘どころ（ステークホルダ編）</b><ol>
+<li><strong>ステークホルダを漏らさない</strong>（今は関係者が多方面に広がっている）</li>
+<li>立場によって<strong>問題の見え方が違う</strong>ことを知る</li>
+<li>ステークホルダ同士の<strong>対立や関連</strong>を見極める（放置すると、最優先の課題を見落とす）</li>
+</ol></div></div></div></div>
+
+<h4>真の原因を探す「なぜなぜ分析」（p.104〜106）</h4>
+<p>要求が出た理由（問題・ニーズ）の<strong>源泉</strong>をつかみ、<strong>なぜ？を繰り返して真の原因を見極め</strong>ます。原典の例は「情報系システムが利用されていない」という問題です。原因が「探す場所が複数ある」なら対策は「サーバー統合」など、「情報が多すぎる」なら「有用な情報に絞り込む」など、<strong>原因によって対策が変わります</strong>。</p>
+<ul class="tree">
+ <li><span class="node root">問題：学校の連絡アプリが使われない</span>
+  <ul>
+   <li><span class="node">なぜ？ お知らせを探しにくい</span>
+    <ul><li><span class="node">なぜ？ 掲示場所が3つに分かれている</span> → 手段：場所を一本化</li>
+        <li><span class="node">なぜ？ お知らせが多すぎる</span> → 手段：重要なものに絞る</li></ul></li>
+   <li><span class="node">なぜ？ そもそも開く習慣がない</span> → 手段：通知の工夫</li>
+  </ul></li>
+</ul>
+<p class="small">↑原典の例を参考にした、このサイト独自の学校版のたとえです。</p>
+<aside class="callout point"><div class="callout-title">勘どころ</div><p>すべての原因に対処しようとすると<strong>要求が膨らみます</strong>。ボトルネックになっている問題、効果の大きな問題を見極めて、<strong>「何を課題にするか」を絞る</strong>のが、適切な解決テーマ設定のポイントです（p.106）。</p></aside>
+
+<section class="quiz" data-quiz>
+  <p class="q">原典の定義で、「問題」とはどういうものですか？</p>
+  <ul class="choices">
+    <li>問題を解決するために何をすべきかというテーマ</li>
+    <li data-correct>あるべき姿と現状との負のギャップであり、解決を要する事実</li>
+    <li>システムに追加してほしい機能の一覧</li>
+    <li>プロジェクトの予算超過のこと</li>
+  </ul>
+  <div class="explain">原典 p.104：問題＝「あるべき姿と現状との負のギャップ」で「解決を要する事実」。課題＝「問題を解決するために何をすべきか」「解決すべきテーマ」。この違いを意識して要求を抽出するのが趣旨です。</div>
+</section>
+
+<section class="quiz" data-quiz>
+  <p class="q">「なぜなぜ分析」を行う目的はどれ？</p>
+  <ul class="choices">
+    <li>担当者の責任を追及するため</li>
+    <li>とにかく要求の数を増やすため</li>
+    <li data-correct>真の原因を見極めて、本当に解決すべき課題を設定するため</li>
+    <li>議事録を短くするため</li>
+  </ul>
+  <div class="explain">要求の源泉である問題の「なぜ」を掘り下げ、真の原因を見極めることで、効果的な課題・要求を設定できます（原典 p.105）。ただし、すべての原因を解決しようとして要求を膨らませないことも大切です。</div>
+</section>
+
+<h3 id="br13">4.1.3 ゴールの抽出（BR.1.3）　<span class="ref">p.107</span></h3>
+<div class="cards"><div class="card"><div class="card-head"><span>経営に貢献する要求にならない／業務の目的が不明確</span><span class="code">BR.1.3</span></div><div class="card-body">
+<div class="trouble"><b>困りごと</b>多額の投資をしたのに「箱（ハード）や画面が変わっただけ」。システム化要求が、経営の目的にどう貢献するか分からない。</div>
+<div class="tips"><b>勘どころ（経営レベル）</b><ol>
+<li>経営レベルの<strong>目的・目標・施策</strong>は、本来は構想立案・企画の時点で出ているはず。<strong>要件定義でそれを「決める」のではなく「確認」する</strong>。無ければ中長期計画や年次方針から整理して経営層に確認</li>
+<li>目的・目標には<strong>レベル</strong>がある（経営／事業部門長／リーダー／現場）。レベルを取り違えるな</li>
+<li>経営施策（新しい営業拠点を作る、組織を変える等）も<strong>手段</strong>として洗い出す</li>
+</ol></div>
+<div class="tips" style="margin-top:8px"><b>勘どころ（業務レベル）</b><ol>
+<li><strong>目的と手段の違い</strong>を意識する（「〜を達成したい」は目的、「〜を実施したい」は手段の要求。例：「工数を削減したい」は目的、「自動集計機能を作りたい」は手段）</li>
+<li><strong>目的と目標の違い</strong>を意識する（目的＝目指す方向・ゴール、目標＝そこへ近づく目印（マイルストーン）で、「現状はこれくらい→いつまでに→どのくらい」という時期と数値を持つ）</li>
+<li>目的・目標にも<strong>レベルがある</strong>ことを意識する</li>
+<li>以上を踏まえて<strong>業務レベルの目的・目標</strong>を抽出する</li>
+</ol></div></div></div></div>
+<p>経営レベルの目的・目標の例として、原典は次を挙げます：売上を上げる／コストを下げる／品質を上げる／納期を守る／顧客満足度を上げる／安全性を上げる／リスクを下げる／モチベーションを上げる／コンプライアンスを守る／環境・社会貢献。<strong>ITが一通り入った今は、コストダウン以外の価値</strong>も求められます（p.109）。</p>
+
+<h3 id="br14">4.1.4 手段の抽出（BR.1.4）　<span class="ref">p.113</span></h3>
+<div class="cards"><div class="card"><div class="card-head"><span>効果的な手段が出てこない／システム化ばかりになる</span><span class="code">BR.1.4</span></div><div class="card-body">
+<div class="tips"><b>勘どころ</b><ol>
+<li>手段にもレベルがある（経営施策／実業務の手段／システム化）。目的と<strong>つながり</strong>を意識する</li>
+<li>手段は複数ある。<strong>他に、もっと良い手段はないか</strong>（十分性）を検討する</li>
+<li><strong>業務の手段とシステムの手段の両方</strong>を出す。「システム化したい」は手段の一つにすぎず、システム側の人は重要視しがちだが、忘れてはいけない</li>
+</ol></div>
+<p class="small">コラム5「アイデア発想の方法」（p.116）も参照。</p></div></div></div>
+
+<section class="quiz" data-quiz>
+  <p class="q">要件定義の工程で、経営レベルの目的・目標について、原典が勧める態度は？</p>
+  <ul class="choices">
+    <li>要件定義の工程で、担当者が一から決める</li>
+    <li data-correct>構想・企画の段階で示されたものを確認し、足りなければ整理して経営層に確認する</li>
+    <li>現場の要望をそのまま経営目標とみなす</li>
+    <li>経営目標は要件定義には関係がない</li>
+  </ul>
+  <div class="explain">原典 p.108：経営レベルの目的・目標や施策は、構想立案・システム化企画で提示されているのが本来の姿で、要件定義工程でそれを検討するのは誤り。提示されたものを確認し、不明確なら経営層に確認を求めます。</div>
+</section>
+
+<section class="quiz" data-quiz>
+  <p class="q">次のうち、「目的」ではなく「手段」にあたるものはどれ？</p>
+  <ul class="choices">
+    <li>顧客満足度を上げる</li>
+    <li>売上を上げる</li>
+    <li data-correct>問い合わせ管理システムを導入する</li>
+    <li>コストを下げる</li>
+  </ul>
+  <div class="explain">システムの導入は、目的（顧客満足度・売上・コスト）を達成するための手段です。「システム化したい」という要求は手段に対する要求であり、目的とのつながりを確認する必要があります（原典 p.115）。</div>
+</section>
+
+<h2 id="analyze">4.2 ビジネス要求の分析（BR.2）</h2>
+<aside class="callout src"><div class="callout-title">原典メモ</div><p>原典 p.118〜154</p></aside>
+
+<h3 id="br21">4.2.1 要求の体系化（BR.2.1）　<span class="ref">p.118</span></h3>
+<p>集めた要求を、<strong>目的 ⇄ 手段のツリー</strong>に整理して、全体としてムダも不足もないかを確かめます。</p>
+<div class="table-wrap"><table>
+<tr><th>観点</th><th>見る向き</th><th>問いかけ</th></tr>
+<tr><td><strong>妥当性</strong></td><td>下から上</td><td>この手段は、本当に上の目的のためになっているか？（目的に合わない要求は捨てる）</td></tr>
+<tr><td><strong>十分性</strong></td><td>上から下</td><td>この手段だけで目的を達成できるか？ もっと効果的な手段はないか？</td></tr>
+</table></div>
+<p>さらに、目標には<strong>評価指標（測定尺度）</strong>を設定し、「具体的な数値目標がない」「対策が具体的でない」という要求の曖昧さを解消します（p.125）。</p>
+<aside class="callout kid"><div class="callout-title">中学生向けに言うと</div><p>夏休みの目標が「勉強をがんばる」だと、がんばったか分かりません。「毎日2時間」「ドリルを8月中に1冊」のように<strong>数えられる形</strong>にすると、できたかどうかが見えます。これが評価指標です。</p></aside>
+
+<h3 id="br22">4.2.2 要求の具体化（BR.2.2）　<span class="ref">p.127</span></h3>
+<p>要求を<strong>新しい業務の姿</strong>として具体的に描きます。原典は「業務の可視化」を3つの視点で進めます。</p>
+<div class="table-wrap"><table>
+<tr><th>視点</th><th>やること</th><th>勘どころの要点</th></tr>
+<tr><td><strong>情報（データ）構造</strong>（p.128）</td><td>業務で扱う「もの」（顧客、商品…）の整理。概念データモデル（ER図）</td><td>管理対象のバリエーションを整理・削減。業務ルールと照らし合わせて描く。業務部門には作成が難しいので、システム部門やベンダが作って、工夫して確認してもらう</td></tr>
+<tr><td><strong>ビジネスプロセス</strong>（p.135）</td><td>仕事の流れ（業務フロー）。問題・課題や要求を<strong>フロー上に紐づけて</strong>描く</td><td>業務プロセスのバリエーションを整理。<strong>業務パッケージの適用</strong>も検討（ただし安易は禁物）</td></tr>
+<tr><td><strong>両面の整合性</strong>（p.140）</td><td>状態遷移図やCRUD図で、情報とプロセスの食い違いを確認</td><td>業務パターンを削減してシンプルにする</td></tr>
+</table></div>
+
+<h3 id="br23">4.2.3 優先順位付け（BR.2.3）　<span class="ref">p.142</span></h3>
+<p>すべての要求を実現できるプロジェクトは稀です。<strong>限られた時間とお金に収めるため、優先順位を付け、効果の薄い要求や贅沢な要求は「捨てる」選択をします。</strong></p>
+<h4>判断基準（p.142〜143）：優先度は「総合評価」で決める</h4>
+<div class="table-wrap"><table>
+<tr><th>基準</th><th>問いかけ</th></tr>
+<tr><td><strong>有効性</strong></td><td>目的・目標にどれだけ貢献するか</td></tr>
+<tr><td><strong>必要性</strong></td><td>法律対応・内部統制・社会的責任・将来性の面で必要か</td></tr>
+<tr><td><strong>緊急性</strong></td><td>期限が迫っているか（例：4月1日に法律が変わる）</td></tr>
+<tr><td><strong>費用</strong></td><td>実現・運用にいくらかかるか（費用対効果）</td></tr>
+<tr><td><strong>実現性</strong></td><td>技術的に・人材的に、本当に実現できるか</td></tr>
+<tr><td><strong>新たな問題</strong></td><td>実現したことで新しい問題が起きないか</td></tr>
+</table></div>
+<aside class="callout point"><div class="callout-title">勘どころ</div><p>要求が多いと、全部を精密に評価するだけで時間がかかります。そこで<strong>「大きな判断」と「詳細な判断」を使い分けます</strong>。たとえば「効果が大きい／あり／少ない」の3段階でざっくり振り分け、<strong>効果が少ないものを早めに外す</strong>など（p.143〜144）。また、優先順位を付けても絞り切れないときは、<strong>要求を捨てる</strong>、または<strong>先送りする</strong>（棄却、p.148）。</p></aside>
+<aside class="callout eg"><div class="callout-title">たとえ話</div><p>文化祭の出し物の案が20個出たとき、全部を細かく採点するのは大変。まず「お客さんが絶対喜ぶ／まあまあ／効果が薄い」で仕分けし、<strong>効果が薄いものから外す</strong>のと同じです。</p></aside>
+
+<section class="quiz" data-quiz>
+  <p class="q">優先順位を決めるときの判断基準として、原典が挙げているものを<strong>3つ</strong>選んでください。</p>
+  <ul class="choices">
+    <li data-correct>有効性（目的にどれだけ貢献するか）</li>
+    <li>担当者の好み</li>
+    <li data-correct>緊急性（期限が迫っているか）</li>
+    <li>提案者の声の大きさ</li>
+    <li data-correct>実現性（技術・人材で実現できるか）</li>
+  </ul>
+  <div class="explain">原典の判断基準は、有効性・必要性・緊急性・費用・実現性・新たな問題の6つです（p.142〜143）。好みや声の大きさは客観的な基準ではありません。</div>
+</section>
+
+<section class="quiz" data-quiz>
+  <p class="q">要求が多すぎて、優先順位を付けても全部は実現できません。原典が示す方向は？</p>
+  <ul class="choices">
+    <li>全員の要求を実現するため、期限を延ばし続ける</li>
+    <li>声の大きい人の要求だけを実現する</li>
+    <li data-correct>効果の薄い要求は「捨てる」か「先送り」にする（棄却）</li>
+    <li>品質を下げて全部を実現する</li>
+  </ul>
+  <div class="explain">原典 p.142・148：要求は取捨選択しなければならず、効果の薄い要求や贅沢な要求は捨てる選択をする。また、最低限の機能でリリースして評価し、育てる方法もあり、どの要求が先送りできるかを判断できるようにしておく必要があります。</div>
+</section>
+
+<h3 id="br24">4.2.4 要求の交渉（BR.2.4）　<span class="ref">p.149</span></h3>
+<div class="cards"><div class="card"><div class="card-head"><span>経営層・事業部門長への説明／絞り込みの合意</span><span class="code">BR.2.4</span></div><div class="card-body">
+<div class="trouble"><b>困りごと</b>成果物をそのまま見せても分かってもらえない。声の大きい人に押し切られる。要求が衝突してさばけない。</div>
+<div class="tips"><b>勘どころ（説明）</b><ol>
+<li><strong>説明相手の視点に合った資料</strong>を準備（例：経営層向けにはA4/A3用紙1枚で「何が変わり、何が良くなるか」）</li>
+<li>説明用資料づくりを<strong>計画に入れ、担当者とスケジュールを決める</strong></li></ol></div>
+<div class="tips" style="margin-top:8px"><b>勘どころ（交渉・合意）</b><ol>
+<li>メンバー全員に<strong>当事者意識</strong>を持たせる（自分の言葉で外に説明できる）</li>
+<li><strong>声の大きい人に負けない</strong>（客観的な根拠で）</li>
+<li>署名するだけの<strong>セレモニーでないレビュー</strong>を行う</li>
+<li>決まらないときのため、<strong>ステアリングコミッティ</strong>（上位層の意思決定の場）を用意する</li></ol></div></div></div></div>
+
+<section class="quiz" data-quiz>
+  <p class="q">「ステアリングコミッティ」を用意しておく狙いは？</p>
+  <ul class="choices">
+    <li>会議の回数を増やすため</li>
+    <li data-correct>当事者間で決まらないことを、上位層の意思決定に委ねて早く解決するため</li>
+    <li>ベンダ企業を選ぶため</li>
+    <li>ドキュメントを廃棄するため</li>
+  </ul>
+  <div class="explain">上位層の判断を仰ぐべき事項や、意見の衝突で合意に時間がかかるケースでは、上位層に決定を委ねるほうが早い。その準備としてプロジェクト計画時に用意しておきます（原典 p.153）。</div>
+</section>
+
+<h2 id="doc">4.3 ビジネス要求の文書化（BR.3）</h2>
+<aside class="callout src"><div class="callout-title">原典メモ</div><p>原典 p.155〜156</p></aside>
+<p>BRで作る書類の<strong>全体像と関連</strong>を、最初に明確にしておきます。書類同士で食い違い（不整合）が起きるのは、全体像を理解していないためです。原典は「成果物関連図」を使って解説しています（図4.35、p.155）。詳しい書類の種類は <a href="ch07.html">第7章</a> へ。</p>
+
+<h2 id="list">問題と勘どころ 一覧（早見表）</h2>
+<div class="table-wrap"><table>
+<tr><th>区分</th><th>悩み</th><th>キーワード</th><th>原典</th></tr>
+<tr><td>BR.1.1 現状把握</td><td>現行の業務・システムが分からない／分析者以外に伝わらない</td><td>可視化・再学習・資料発掘・共通認識</td><td class="ref">p.91</td></tr>
+<tr><td>BR.1.2 問題・課題</td><td>ステークホルダを見誤る／真の問題が見つからない</td><td>漏れなく洗い出す・なぜなぜ分析</td><td class="ref">p.101</td></tr>
+<tr><td>BR.1.3 ゴール</td><td>経営に貢献しない／業務の目的が不明</td><td>目的と手段・目的と目標・レベル</td><td class="ref">p.107</td></tr>
+<tr><td>BR.1.4 手段</td><td>効果的な手段が出てこない</td><td>手段のレベル・十分性・業務とシステム両面</td><td class="ref">p.113</td></tr>
+<tr><td>BR.2.1 体系化</td><td>要求が全体として効果的でない／具体性がない</td><td>目的‐手段ツリー・妥当性・十分性・評価指標</td><td class="ref">p.118</td></tr>
+<tr><td>BR.2.2 具体化</td><td>要求が業務の姿に反映されない</td><td>情報／プロセス／整合性</td><td class="ref">p.127</td></tr>
+<tr><td>BR.2.3 優先順位</td><td>絞り切れない</td><td>客観基準・大小の判断・棄却</td><td class="ref">p.142</td></tr>
+<tr><td>BR.2.4 交渉</td><td>うまく説明・合意できない</td><td>相手別資料・当事者意識・ステアリングコミッティ</td><td class="ref">p.149</td></tr>
+<tr><td>BR.3.1 文書化</td><td>書類の全体像が分からない／食い違う</td><td>成果物関連図</td><td class="ref">p.155</td></tr>
+</table></div>
+
+<section class="quiz" data-quiz>
+  <p class="q">「要求体系化」で、目的‐手段の構造を<strong>上から下</strong>に向かって「この手段だけで目的を達成できるか」を確かめる観点を何といいますか？</p>
+  <ul class="choices">
+    <li>妥当性</li>
+    <li data-correct>十分性</li>
+    <li>緊急性</li>
+    <li>実現性</li>
+  </ul>
+  <div class="explain">十分性は構造を上から下に検証すること（目的に対して手段が必要十分か）、妥当性は下から上に検証すること（手段が上位の目的に合っているか）です（原典 p.119〜120）。</div>
+</section>
+
+<div class="done-box"><button type="button" class="btn" data-done hidden>このページを読み終えた</button></div><nav class="pager" aria-label="前後のページ"><a class="pager-prev" href="ch03.html"><small>前へ</small>3　全体像：プロセスと用語</a><a class="pager-next" href="ch05.html"><small>次へ</small>5　システム化要求定義（SR）</a></nav>
+</main>
+</div>
+<footer class="site-footer">
+<p>このサイトは、独立行政法人情報処理推進機構（IPA）が公開する『ユーザのための要件定義ガイド 第2版』を読み進めるための<strong>非公式の副読本</strong>です。IPAとは関係がありません。内容はこのサイト作成者による要約・言い換えで、原典の記述と異なる場合があります。正確な内容は必ず<a href="https://www.ipa.go.jp/archive/publish/tn20191220.html">原典（IPAの公開ページ）</a>でご確認ください。文中の「p.◯◯」は原典に印刷されているページ番号です（PDFビューアでは＋11ページ目）。</p>
+</footer>
+<script src="assets/quiz.js" defer></script>
+</body>
+</html>

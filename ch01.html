@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>背景：なぜ今、要件定義が大事なのか | 要件定義ガイド・ガイド</title>
+<meta name="description" content="システム開発が失敗する理由の半分以上は「要件定義」にあります。時代の流れと数字から、その理由を見ます。">
+<script>document.documentElement.classList.add('js');</script>
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body data-page="ch01">
+<a class="skip" href="#main">本文へ移動</a>
+<header class="topbar">
+  <a class="brand" href="index.html">要件定義ガイド・ガイド</a>
+  <span class="brand-sub">IPA『ユーザのための要件定義ガイド 第2版』の非公式・副読本</span>
+</header>
+<div class="layout">
+<details class="sitenav" open>
+  <summary>目次</summary>
+  <nav aria-label="サイト内の目次"><ol>
+<li><a href="index.html" data-slug="index" data-quizzes="0"><span class="nav-label">トップ</span><span class="nav-badge" data-badge></span></a></li>
+<li><a href="ch00.html" data-slug="ch00" data-quizzes="4"><span class="nav-label">0　このガイドは何のガイド？</span><span class="nav-badge" data-badge></span></a></li>
+<li><a href="ch01.html" aria-current="page" data-slug="ch01" data-quizzes="6"><span class="nav-label">1　背景：なぜ今、要件定義が大事？</span><span class="nav-badge" data-badge></span></a></li>
+<li><a href="ch02.html" data-slug="ch02" data-quizzes="5"><span class="nav-label">2　問題認識：立場ごとの心がまえ</span><span class="nav-badge" data-badge></span></a></li>
+<li><a href="ch03.html" data-slug="ch03" data-quizzes="5"><span class="nav-label">3　全体像：プロセスと用語</span><span class="nav-badge" data-badge></span></a></li>
+<li><a href="ch04.html" data-slug="ch04" data-quizzes="8"><span class="nav-label">4　ビジネス要求定義（BR）</span><span class="nav-badge" data-badge></span></a></li>
+<li><a href="ch05.html" data-slug="ch05" data-quizzes="4"><span class="nav-label">5　システム化要求定義（SR）</span><span class="nav-badge" data-badge></span></a></li>
+<li><a href="ch06.html" data-slug="ch06" data-quizzes="6"><span class="nav-label">6　要件定義マネジメント（RM）</span><span class="nav-badge" data-badge></span></a></li>
+<li><a href="ch07.html" data-slug="ch07" data-quizzes="4"><span class="nav-label">7　主要ドキュメント（DD）</span><span class="nav-badge" data-badge></span></a></li>
+<li><a href="review.html" data-slug="review" data-quizzes="13"><span class="nav-label">総まとめ：復習クイズ</span><span class="nav-badge" data-badge></span></a></li>
+<li><a href="glossary.html" data-slug="glossary" data-quizzes="0"><span class="nav-label">用語集</span><span class="nav-badge" data-badge></span></a></li>
+  </ol></nav>
+</details>
+<main id="main" class="content">
+<header class="page-head">
+<p class="kicker">第1章</p>
+<h1>背景：なぜ今、要件定義が大事なのか</h1>
+<p class="lead">システム開発が失敗する理由の半分以上は「要件定義」にあります。時代の流れと数字から、その理由を見ます。</p>
+<div class="chips"><span class="chip">原典 第1章（p.15〜40）</span><span class="chip">読む目安 約15分</span><span class="chip">クイズ 6問</span></div>
+<p class="page-progress" data-page-progress hidden></p>
+</header>
+<aside class="callout point"><div class="callout-title">この章のひとこと</div><p>ITシステムは「紙の作業の置き換え」から「会社の競争力そのもの」へ役割が変わりました。ところが開発現場では、<strong>遅れ・不満・予算オーバーの主な原因が「要件定義」</strong>にあり、しかも要件定義そのものが昔より難しくなっています。</p></aside>
+
+<nav class="toc-local" aria-label="このページの内容"><strong>このページの内容</strong><ol>
+<li><a href="#stages">ITの役割の3つのステージ</a></li><li><a href="#existing">古くなったシステムの現実</a></li><li><a href="#projects">開発プロジェクトの現実</a></li><li><a href="#dx">DXの時代</a></li><li><a href="#three">要件定義に求められる3つのこと</a></li><li><a href="#shift">変わる立場・増える非機能要求</a></li><li><a href="#hard">ますます難しくなる要件定義</a></li></ol></nav>
+
+<h2 id="stages">ITの役割の3つのステージ（1.1.1）</h2>
+<aside class="callout src"><div class="callout-title">原典メモ</div><p>原典 p.16〜18</p></aside>
+<div class="flow">
+  <div class="step"><b>① 置き換えステージ</b>紙や口頭のやりとりをITに置き換える（台帳・伝票・帳票）</div><div class="arrow">→</div>
+  <div class="step"><b>② 効率化ステージ</b>社内事務を効率化。全社でつなぐ「全体最適」への動き</div><div class="arrow">→</div>
+  <div class="step hl"><b>③ 競争力強化ステージ</b>ITを売上向上など、会社の競争力のために使う</div>
+</div>
+<ul>
+<li><strong>①のころ</strong>：関係者は少数の事務担当者。ベンダが画面や帳票のレイアウトの横に仕様を書く程度でも、開発ができました。</li>
+<li><strong>②のころ</strong>：部門ごとにバラバラのシステム（<strong>サイロ化</strong>）が増え、データの二重入力や食い違いが発生。全社でつなぐ統合を目指したものの、既存システムを「つなぎ合わせただけ」で巨大化・複雑化した例も多く、要件定義が難しくなりました。ここでIPAは「<strong>要件定義はユーザの責任</strong>」と強く訴えました。</li>
+<li><strong>③の今</strong>：経営者は「効率化のためだけの大きな投資」をためらい、<strong>売上向上や業務改革に直結するIT</strong>を求めています。</li>
+</ul>
+<aside class="callout kid"><div class="callout-title">中学生向けに言うと</div><p>最初は「手書きの名簿をパソコンにするだけ」でよかったのが、今は「ITでお店の売上を伸ばすにはどうする？」を考える時代になった、ということです。作るものが難しくなった分、<strong>最初に何をなぜ作るのかを決める作業（要件定義）</strong>の重みが増しました。</p></aside>
+
+<section class="quiz" data-quiz>
+  <p class="q">ITの活用段階を古い順に並べたものはどれ？</p>
+  <ul class="choices">
+    <li>競争力強化 → 効率化 → 置き換え</li>
+    <li data-correct>置き換え → 効率化 → 競争力強化</li>
+    <li>効率化 → 置き換え → 競争力強化</li>
+    <li>置き換え → 競争力強化 → 効率化</li>
+  </ul>
+  <div class="explain">紙や口頭のやりとりのIT化（置き換え）→ 社内事務の効率化 → 売上向上などの競争力強化、と進んできました（原典 p.16）。</div>
+</section>
+
+<h2 id="existing">古くなったシステムの現実（1.1.2）</h2>
+<aside class="callout src"><div class="callout-title">原典メモ</div><p>原典 p.19〜20。数字は原典が引用している調査（JUAS）に基づく</p></aside>
+<div class="stats">
+  <div class="stat"><div class="num">約8割強<small>の企業</small></div><p>何らかの「老朽化したシステム（レガシー）」を抱えている（原典 図1.3）</p></div>
+  <div class="stat"><div class="num">80 : 20</div><p>IT予算の配分。「いまの仕事を維持する費用」対「新しい施策への投資」。5年間ほぼ変わらず（原典 図1.4）</p></div>
+</div>
+<p>何度も改造・拡張を重ねたシステムは、巨大で複雑になり、中身が誰にも分からない<strong>ブラックボックス</strong>になりがちです。ドキュメントは古くなり、業務に詳しい人は定年退職し、「システム部門が保守しているから分かっているはず」と責任を押し付けられることもあります。</p>
+<aside class="callout warn"><div class="callout-title">つまずきポイント</div><p>経営者が「システムは動いているのに、なぜ多額を投じて作り直すのか」と考えてしまうのも、現実の問題だと原典は述べています。古いシステムの問題を<strong>経営の問題として説明する</strong>必要があります。</p></aside>
+
+<h2 id="projects">開発プロジェクトの現実（1.1.3）</h2>
+<aside class="callout src"><div class="callout-title">原典メモ</div><p>原典 p.21〜24</p></aside>
+<div class="stats">
+  <div class="stat"><div class="num">43.9<small>％</small></div><p>500人月以上の大規模プロジェクトのうち、2018年度に「予定より遅延」した割合</p></div>
+  <div class="stat"><div class="num">23.8<small>％</small></div><p>同じく大規模プロジェクトで、経営者がシステムの品質に不満を持った割合</p></div>
+  <div class="stat"><div class="num">50<small>％以上</small></div><p>工期が遅れた理由のうち、要件定義の問題が占める割合（479プロジェクトの調査、原典 図1.7）</p></div>
+</div>
+<aside class="callout kid"><div class="callout-title">中学生向けに言うと</div><p>「人月（にんげつ）」は仕事の量の単位で、1人が1か月働く量が1人月。500人月は「100人で5か月」くらいの大仕事です。そういう大きな仕事の約4割以上が予定より遅れ、4件に1件で社長さんが「できがよくない」と感じています。そして<strong>遅れの理由の半分以上は、最初に何を作るか決める段階の問題</strong>でした。</p></aside>
+
+<h3>ユーザとベンダの「境目」は要件定義</h3>
+<p>システム開発は「経営の要求 → システム化構想 → 要件定義 → …」と進みます。<strong>ユーザ企業とベンダ企業の責任分担の境目が要件定義</strong>です。ところが日本では、要件定義から<strong>請負契約</strong>にして、ベンダに丸投げしてしまうケースが少なくありません。そのせいで「ベンダが業務を分かってくれているはず」という前提のまま進み、責任や役割が曖昧になり、紛争・訴訟になる例も増えている、と本書は指摘します（p.23）。</p>
+<ul>
+<li>IPAは「要件定義は<strong>発注者の責任</strong>」と述べています。</li>
+<li>経済産業省の「情報システム・モデル取引・契約書」は、要件定義を<strong>準委任契約</strong>にすることを推奨しています。</li>
+</ul>
+
+<details class="more"><summary>さらに：再構築・全体最適・システム部門の苦悩（p.23〜24）</summary>
+<ul>
+<li><strong>再構築の難しさ</strong>：新しい要求は言い出す人がいるので検討できますが、変更のない部分は安易に「<strong>現行踏襲</strong>」で片づけられます。しかし「現行」が何なのか、誰も説明できないことが多い。</li>
+<li><strong>全体最適の難しさ</strong>：現場は慣れた業務を続けたがり、全社最適より部門ごとの最適が優先されがち。経営層の決断とリーダーシップが要ります。</li>
+<li><strong>システム部門の苦悩</strong>：変えたくても費用・期間が膨大で予算が通らない。既存システムの現状を経営課題として経営層に認識させる活動が必要です。</li>
+</ul></details>
+
+<details class="more"><summary>コラム1「日本のITが抱える課題」を一言で</summary>
+<p>SE（システムエンジニア）がユーザ企業とベンダ企業のどちらに所属するか、日本は「ユーザ25：ベンダ75」で、米国は逆の「ユーザ75：ベンダ25」。日本はベンダ頼みの度合いが高く、ユーザ企業の中にIT人材が少ないため、新しい技術の採用などで不利になりうる、と述べています（原典 p.25〜26）。また、日本企業はITを「削減したい費用」と見がちで、米国企業は「前向きな投資」と見る傾向があるという指摘もあります。</p></details>
+
+<section class="quiz" data-quiz>
+  <p class="q">原典が示す調査で、工期が遅れた理由のうち「要件定義の問題」が占める割合は？</p>
+  <ul class="choices">
+    <li>約1割</li>
+    <li>約2割</li>
+    <li data-correct>5割以上</li>
+    <li>ほぼ0割（要件定義は原因ではない）</li>
+  </ul>
+  <div class="explain">工期遅延の理由の50％以上が要件定義の問題にある、と原典は述べています（p.23、図1.7）。予算オーバーや品質不良でも要件定義の問題が多いと指摘されています。</div>
+</section>
+
+<section class="quiz" data-quiz>
+  <p class="q">ユーザ企業とベンダ企業の責任分担の「境目」になるのは、どの工程ですか？</p>
+  <ul class="choices">
+    <li>プログラミング</li>
+    <li>テスト</li>
+    <li data-correct>要件定義</li>
+    <li>運用・保守</li>
+  </ul>
+  <div class="explain">原典 p.23：システム開発の流れの中で、ユーザ企業とベンダ企業の責任分担の境目は要件定義だとされています。ここを丸投げにするとトラブルになりがちです。</div>
+</section>
+
+<h2 id="dx">DXの時代（1.1.4）</h2>
+<aside class="callout src"><div class="callout-title">原典メモ</div><p>原典 p.27〜34（コラム2「DX関連技術」を含む）。本サイトでは要点のみ</p></aside>
+<p>原典は、DXを「AIなど最新技術で業務を効率化すること」ではなく、<strong>新しい価値を生み、ビジネスモデルそのものを変える</strong>ことだと説明しています。あらゆる人やモノがインターネットにつながる時代に、ビジネスモデルを変えられない会社は競争で不利になる、という警鐘です。</p>
+<p>そのために必要なこととして、経済産業省のDXレポートが挙げる2点が、本書の背景になっています。</p>
+<ol><li>デジタル時代に合った<strong>新しいビジネスモデルをつくること</strong></li><li>DXの足かせになっている<strong>既存ITシステムの再構築</strong></li></ol>
+
+<h2 id="three">要件定義に求められる3つのこと（1.2.1）</h2>
+<aside class="callout src"><div class="callout-title">原典メモ</div><p>原典 p.35〜36</p></aside>
+<p>2020年4月施行の民法改正により、請負契約の「瑕疵（かし）担保責任」という考え方がなくなり、「<strong>契約の内容に適合しない</strong>仕事の目的物」という言い方になりました。バグがないだけでなく、「経費精算を効率化する」といった<strong>契約の目的を達成できるシステムを作ったか</strong>が問われやすくなる、と本書は読み取っています。（実際には契約書の記載が優先されます。）だから、要件定義で合意をしっかり作っておく必要があります。</p>
+
+<div class="cards">
+ <div class="card"><div class="card-head"><span>① 経営や業務に貢献する要求を見極める</span><span class="code">なにを作る？</span></div><div class="card-body"><p>すべての要求は実現できません。「経営や業務のためになるか」で選び、経営層・業務部門と合意します。</p></div></div>
+ <div class="card"><div class="card-head"><span>② 要求を実現する新しい業務をつくり上げる</span><span class="code">どう変わる？</span></div><div class="card-body"><p>仕事の流れが変わらないのに、システムという「箱」だけ新しくしても意味が薄い。<strong>新しい業務プロセスを定義し、運用までつなげる</strong>のも要件定義の仕事です。</p></div></div>
+ <div class="card"><div class="card-head"><span>③ 「抜け」「漏れ」「あいまい」なく開発へつなぐ</span><span class="code">ちゃんと伝わる？</span></div><div class="card-body"><p>システム開発の失敗原因の多くは要件定義にあり、なかでも<strong>要求仕様の抜け・漏れ・あいまい</strong>が最多。後で見つかるほど、手戻りの負担は<strong>指数的に</strong>大きくなると言われます。</p></div></div>
+</div>
+
+<section class="quiz" data-quiz>
+  <p class="q">「要件定義でやるべき3つのこと」に<strong>含まれない</strong>ものは？</p>
+  <ul class="choices">
+    <li>経営や業務に貢献する要求を見極める</li>
+    <li>要求を実現する新しい業務を作り上げる</li>
+    <li>要求仕様を「抜け」「漏れ」「あいまい」なく開発につなげる</li>
+    <li data-correct>できるだけ新しい最新技術を使うことを最優先にする</li>
+  </ul>
+  <div class="explain">最新技術の採用そのものは目的ではありません。大切なのは、経営・業務への貢献、新しい業務づくり、そして仕様を漏れなく正確に伝えることです（原典 p.35〜36）。</div>
+</section>
+
+<h2 id="shift">変わる立場・増える非機能要求（1.2.2〜1.2.3）</h2>
+<aside class="callout src"><div class="callout-title">原典メモ</div><p>原典 p.37〜39</p></aside>
+<ul>
+<li><strong>パラダイムシフト</strong>：クラウドなどが普及し、システムは「サービスを組み合わせて作るもの」へ。システム部門やベンダ企業は、ものづくり中心から<strong>ビジネス視点で経営層・業務部門と対話する</strong>方向へ変わる必要があります。要件定義は「ビジネスとIT構築の橋渡し」で、橋渡し役を<strong>ビジネスアナリスト</strong>と呼びます。</li>
+<li><strong>非機能要求</strong>：「何ができるか」（機能）以外の要求。性能、セキュリティ、信頼性、災害時の事業継続など。経営の関心事になっているのに、利用部門の関心は機能に偏りがちで、要件定義の95％が機能の検討に使われ、非機能は「画面の速さくらい」という例も紹介されています。</li>
+</ul>
+<aside class="callout kid"><div class="callout-title">中学生向けに言うと</div><p><strong>機能</strong>は「できること」（例：スマホのカメラで写真が撮れる）。<strong>非機能</strong>は「どれくらいうまくできるか」（例：暗くてもきれい、すぐ起動する、落としても壊れにくい、個人情報が守られる）。機能が動いても、遅い・よく止まる・情報が漏れるシステムは使えませんよね。</p></aside>
+<p>国際規格（JIS X 25010）でも、製品そのものの品質に加えて<strong>「使うときの品質」</strong>（満足性・使いやすさなど）が重要とされています。IPAが公開する<strong>「非機能要求グレード」</strong>が、上流で非機能を決めるときの助けになります（第7章 7.12で扱います）。</p>
+
+<section class="quiz" data-quiz>
+  <p class="q">次のうち「非機能要求」に当たるものはどれ？</p>
+  <ul class="choices">
+    <li>注文を登録できる</li>
+    <li>請求書を印刷できる</li>
+    <li data-correct>注文画面が、アクセスが集中しても3秒以内に表示される</li>
+    <li>顧客一覧を検索できる</li>
+  </ul>
+  <div class="explain">非機能要求は、機能（できること）以外の、性能・可用性・セキュリティ・使いやすさなどの要求です。「3秒以内に表示」は性能の要求にあたります。他の3つは「できること」（機能）です。</div>
+</section>
+
+<h2 id="hard">ますます難しくなる要件定義（1.2.4）</h2>
+<aside class="callout src"><div class="callout-title">原典メモ</div><p>原典 p.40</p></aside>
+<p>「環境変化が激しくて先が読めないから、要件定義は要らない」という声があります。しかし原典は、<strong>要件定義が不要なのではなく、これまでの進め方ではうまくいかなくなった</strong>のだと述べます。工夫が必要な代表的な3場面は次のとおりです。</p>
+<div class="table-wrap"><table>
+<tr><th>場面</th><th>難しさ</th><th>工夫の方向</th></tr>
+<tr><td>再構築時</td><td>仕様を知る人がいない。「現行踏襲」というあいまいな要求になる</td><td>現状の可視化・理解、「変える／変えない」の判断を工夫する</td></tr>
+<tr><td>本当に役立つ要求が分からない</td><td>新しい顧客層。使ってみないと分からない</td><td>重要な要求の見極め。リリースしてから評価する（リーンスタートアップ、アジャイル開発）</td></tr>
+<tr><td>アイデア創出</td><td>ビジネスモデルチェンジ、新サービス開発</td><td>デザイン思考やUXアプローチなどの発想法を取り入れる</td></tr>
+</table></div>
+<aside class="callout warn"><div class="callout-title">つまずきポイント</div><p>本書は、まず<strong>基本領域</strong>のガイドとしてまとめられています。上の3場面すべてに完全には対応していません。「環境が変わっている」ことを意識して読むのが大切です（原典 p.40）。</p></aside>
+
+<section class="quiz" data-quiz>
+  <p class="q">「環境の変化が激しいから要件定義は不要だ」という意見について、原典の見方に近いのは？</p>
+  <ul class="choices">
+    <li>その通り。これからは要件定義は不要になる</li>
+    <li data-correct>不要なのではなく、従来のやり方ではうまくいかないため、進め方に工夫が必要になる</li>
+    <li>要件定義は一度決めたら絶対に変えてはいけない</li>
+    <li>ベンダに任せれば解決する</li>
+  </ul>
+  <div class="explain">原典 p.40：要件定義が不要なわけではなく、今までの進め方ではうまくいかない、という意味だと整理しています。</div>
+</section>
+
+<div class="done-box"><button type="button" class="btn" data-done hidden>このページを読み終えた</button></div><nav class="pager" aria-label="前後のページ"><a class="pager-prev" href="ch00.html"><small>前へ</small>0　このガイドは何のガイド？</a><a class="pager-next" href="ch02.html"><small>次へ</small>2　問題認識：立場ごとの心がまえ</a></nav>
+</main>
+</div>
+<footer class="site-footer">
+<p>このサイトは、独立行政法人情報処理推進機構（IPA）が公開する『ユーザのための要件定義ガイド 第2版』を読み進めるための<strong>非公式の副読本</strong>です。IPAとは関係がありません。内容はこのサイト作成者による要約・言い換えで、原典の記述と異なる場合があります。正確な内容は必ず<a href="https://www.ipa.go.jp/archive/publish/tn20191220.html">原典（IPAの公開ページ）</a>でご確認ください。文中の「p.◯◯」は原典に印刷されているページ番号です（PDFビューアでは＋11ページ目）。</p>
+</footer>
+<script src="assets/quiz.js" defer></script>
+</body>
+</html>
