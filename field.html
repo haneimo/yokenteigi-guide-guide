@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>現場メモ：原典の「外側」で大事にしたい4つの視点 | 要件定義ガイド・ガイド</title>
+<meta name="description" content="ここは原典の要約ではなく、このサイトの筆者が現場で感じていることです。原典を読むときの「もう一歩先」の問いとして使ってください。">
+<script>document.documentElement.classList.add('js');</script>
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body data-page="field">
+<a class="skip" href="#main">本文へ移動</a>
+<header class="topbar">
+  <a class="brand" href="index.html">要件定義ガイド・ガイド</a>
+  <span class="brand-sub">IPA『ユーザのための要件定義ガイド 第2版』の非公式・副読本</span>
+</header>
+<div class="layout">
+<details class="sitenav" open>
+  <summary>目次</summary>
+  <nav aria-label="サイト内の目次"><ol>
+<li><a href="index.html" data-slug="index" data-quizzes="0"><span class="nav-label">トップ</span><span class="nav-badge" data-badge></span></a></li>
+<li><a href="ch00.html" data-slug="ch00" data-quizzes="4"><span class="nav-label">0　このガイドは何のガイド？</span><span class="nav-badge" data-badge></span></a></li>
+<li><a href="ch01.html" data-slug="ch01" data-quizzes="6"><span class="nav-label">1　背景：なぜ今、要件定義が大事？</span><span class="nav-badge" data-badge></span></a></li>
+<li><a href="ch02.html" data-slug="ch02" data-quizzes="5"><span class="nav-label">2　問題認識：立場ごとの心がまえ</span><span class="nav-badge" data-badge></span></a></li>
+<li><a href="ch03.html" data-slug="ch03" data-quizzes="5"><span class="nav-label">3　全体像：プロセスと用語</span><span class="nav-badge" data-badge></span></a></li>
+<li><a href="ch04.html" data-slug="ch04" data-quizzes="8"><span class="nav-label">4　ビジネス要求定義（BR）</span><span class="nav-badge" data-badge></span></a></li>
+<li><a href="ch05.html" data-slug="ch05" data-quizzes="4"><span class="nav-label">5　システム化要求定義（SR）</span><span class="nav-badge" data-badge></span></a></li>
+<li><a href="ch06.html" data-slug="ch06" data-quizzes="6"><span class="nav-label">6　要件定義マネジメント（RM）</span><span class="nav-badge" data-badge></span></a></li>
+<li><a href="ch07.html" data-slug="ch07" data-quizzes="4"><span class="nav-label">7　主要ドキュメント（DD）</span><span class="nav-badge" data-badge></span></a></li>
+<li><a href="field.html" aria-current="page" data-slug="field" data-quizzes="0"><span class="nav-label">現場メモ：筆者の視点</span><span class="nav-badge" data-badge></span></a></li>
+<li><a href="review.html" data-slug="review" data-quizzes="13"><span class="nav-label">総まとめ：復習クイズ</span><span class="nav-badge" data-badge></span></a></li>
+<li><a href="glossary.html" data-slug="glossary" data-quizzes="0"><span class="nav-label">用語集</span><span class="nav-badge" data-badge></span></a></li>
+  </ol></nav>
+</details>
+<main id="main" class="content">
+<header class="page-head">
+<p class="kicker">筆者より</p>
+<h1>現場メモ：原典の「外側」で大事にしたい4つの視点</h1>
+<p class="lead">ここは原典の要約ではなく、このサイトの筆者が現場で感じていることです。原典を読むときの「もう一歩先」の問いとして使ってください。</p>
+<div class="chips"><span class="chip">読む目安 約8分</span></div>
+<p class="page-progress" data-page-progress hidden></p>
+</header>
+<aside class="callout memo"><div class="callout-title">筆者の現場メモ（原典の内容ではありません）</div><p>このページは<strong>IPAの原典の内容ではありません</strong>。このサイトの筆者が、現場で感じていることを書いた意見です。原典の記述と混同しないよう、各項目の「原典ではどうか」の部分だけが原典に基づく整理で、それ以外は筆者の考えです。</p></aside>
+
+<p>原典は「<strong>要件定義をどう進めるか</strong>」に焦点を当てた本です。それはとても役に立ちます。ただ、現場で使うときは、本の外側にも次の4つの問いを持っておくと、要件定義が「書類づくり」で終わらず、うまくいく確率が上がると筆者は考えています。</p>
+
+<nav class="toc-local" aria-label="このページの内容"><strong>このページの内容</strong><ol>
+<li><a href="#success">① 「やり方」だけでなく「成功させる」</a></li><li><a href="#walk">② 相手の業務を、自分でやってみる</a></li><li><a href="#pain">③ 使う人のペインをつかむ</a></li><li><a href="#biz">④ ビジネスとして成立するか</a></li></ol></nav>
+
+<h2 id="success">① 「やり方」だけでなく「成功させる」</h2>
+<aside class="callout memo"><div class="callout-title">筆者の現場メモ（原典の内容ではありません）</div><p>この本は要件定義の<strong>やり方</strong>にフォーカスしています。だから、「その要件定義をした結果、<strong>導入したシステムが現場で使われ、狙った成果が出たのか</strong>」という、<strong>成功させる</strong>ところは相対的に薄いのでは、と筆者は感じます。</p></aside>
+<h3>原典ではどこまで触れているか</h3>
+<ul>
+<li>目的の達成を意識する記述はあります。民法改正に触れて「<strong>契約の目的を達成できるシステムか</strong>が問われる」（第1章 p.35）、経営層は「要件定義後に、目標をクリアできるか確認する」（第2章 p.42）など。</li>
+<li>稼働後を見据える記述もあります。「<strong>稼働後の運用人材の育成を要件定義から始める</strong>」（4.1.1、p.100）、運用要件書・移行計画書・総合テスト計画書（第7章 7.13）。</li>
+<li>一方で、私が本文を検索した範囲では、「<strong>導入後に効果を測り、うまくいったかを確かめて改善する</strong>」ことを主題にした節は見つかりませんでした（効果測定という語は出てきません）。</li>
+</ul>
+<h3>現場で使える問い</h3>
+<ul>
+<li>この要件定義が「完了」したと言えるのは、書類が揃ったときか、<strong>システムが使われて成果が出たとき</strong>か？</li>
+<li>稼働<strong>後</strong>に、誰が・いつ・どの数字を見て「成功した」と判断するのか。それを要件定義の時点で決めてあるか？</li>
+</ul>
+<aside class="callout kid"><div class="callout-title">中学生向けに言うと</div><p>文化祭の準備で、立派な計画書ができても、<strong>当日にお客さんが来て楽しんでくれなければ成功ではありません</strong>。「何をもって成功とするか」を、準備の最初に決めておく、という考え方です。</p></aside>
+
+<h2 id="walk">② 相手の業務を、自分でやってみる</h2>
+<aside class="callout memo"><div class="callout-title">筆者の現場メモ（原典の内容ではありません）</div><p>聞き取りだけでなく、<strong>相手の業務を自分でやってみる</strong>と、システムのあり方が見えてきます。「やってみた人の目」を持つことが、要件定義の質を上げると筆者は感じます。</p></aside>
+<h3>原典ではどこまで触れているか</h3>
+<ul>
+<li>現状把握（BR.1.1）では、現行システムの可視化、業務担当者からの<strong>再学習</strong>、資料の発掘、実態との照合を勧めています（p.91〜）。担当者の頭の中にしかない情報があるので聞き取りが必要、という考え方です。</li>
+<li>ただし、私が見た範囲では「<strong>自分で業務を体験する</strong>」ことを勧める明確な記述は見つかりませんでした（「やってみる」という語は出てきません）。</li>
+</ul>
+<h3>現場で使える問い</h3>
+<ul>
+<li>相手の担当者の横で、<strong>半日でも実際の作業を見る・やる</strong>機会をつくれるか？</li>
+<li>聞き取りでは出てこなかった「例外」「ひと手間」「裏技」はなかったか？</li>
+</ul>
+<aside class="callout eg"><div class="callout-title">たとえ話</div><p>お店の注文受けを「話を聞いただけ」で設計すると、実際は<strong>忙しい時間にメモを走り書きしている</strong>ことに気づきません。自分が1時間レジに立ってみると、「この画面では間に合わない」と分かります。</p></aside>
+
+<h2 id="pain">③ 使う人の「ペイン」をつかむ</h2>
+<aside class="callout memo"><div class="callout-title">筆者の現場メモ（原典の内容ではありません）</div><p>システムを使う相手が<strong>何に困っているのか（ペイン＝痛み）</strong>を捉えることが出発点です。「機能がほしい」という声の奥にある、困りごとを見ます。</p></aside>
+<h3>原典ではどこまで触れているか</h3>
+<ul>
+<li>「ペイン」という言葉は使っていませんが、近い考え方はあります。<strong>ステークホルダごとに問題・課題の見え方が違う</strong>（BR.1.2、p.102）、<strong>真の問題を、なぜなぜ分析で見極める</strong>（p.104〜106）。</li>
+<li>操作性の要望（「こんな機能がほしい」）が増えて、経営の目的とずれる、という注意もあります（p.107）。</li>
+<li>関係者の立場や<strong>心情</strong>を絵に表すリッチピクチャ（第7章 7.2.3、p.361）も、ペインを捉える道具として使えます。</li>
+</ul>
+<h3>現場で使える問い</h3>
+<ul>
+<li>「それがあると何が楽になる？ なくて何が困る？」と、<strong>機能の前に困りごと</strong>を聞けているか？</li>
+<li>困っているのは<strong>誰</strong>か。ボタンを押す人か、結果を受け取る人か、お客さんか？</li>
+</ul>
+
+<h2 id="biz">④ ビジネスとして成立するか</h2>
+<aside class="callout memo"><div class="callout-title">筆者の現場メモ（原典の内容ではありません）</div><p>もう一歩踏み込んで、「<strong>それを入れて、運用して、ビジネスとして成り立つのか</strong>」を問います。入れても<strong>お金が増えない</strong>、あるいは<strong>コストが見合わない</strong>なら、要件が正しく書けていても意味が薄いからです。</p></aside>
+<h3>原典ではどこまで触れているか</h3>
+<ul>
+<li>ここは、原典にもしっかり書いてあります。<strong>投資効果分析</strong>（RM.3.7、p.327〜）：要件定義の完了時に、プロジェクト目標の妥当性、投資額の妥当性、<strong>投資額と期待効果のバランス</strong>を示して経営層が判断できるようにする。</li>
+<li>投資側には、開発費だけでなく<strong>稼働後3〜5年の保守運用費用</strong>も入れ、効果側も<strong>3〜5年の累積効果</strong>で比べる。要件定義段階では、不測の拡大に備えて<strong>20〜30％以上の予備費</strong>を見込むのが望ましい、とあります（p.327〜328）。</li>
+<li>優先順位付けの判断基準にも<strong>有効性・費用・実現性</strong>があります（BR.2.3、p.142〜143）。事例23「経営者に投資効果を分かりやすく説明する」（p.329）も参照。</li>
+</ul>
+<h3>現場で使える問い</h3>
+<ul>
+<li>それを入れると、<strong>売上が増える・コストが減る・リスクが減る</strong>のどれが、いくら分起きるのか？ その根拠は？</li>
+<li>入れたあとの<strong>運用コスト</strong>（人・保守・教育）まで含めて、採算が合うのか？ 運用する人はいるのか？</li>
+<li>お金に換算しにくい効果（使いやすさ、安心感など）は、どう客観的に示すか？</li>
+</ul>
+<aside class="callout warn"><div class="callout-title">つまずきポイント</div><p>原典は、定性的な効果を無理にお金に換算することは「恣意性が高くなり、判断をゆがめるリスクがある」ので避けた方がよい、とも述べています（p.328）。数字にできるものはし、できないものは<strong>別の客観的な形で示す</strong>、という姿勢です。</p></aside>
+
+<h2>まとめ：4つの問いを、第4〜6章に重ねる</h2>
+<div class="table-wrap"><table>
+<tr><th>筆者の問い</th><th>特に重なる原典の場所</th></tr>
+<tr><td>① 成功させる</td><td><a href="ch06.html#rm4">第6章 RM.4 終結</a>（完了判断）／第7章 7.13（運用・移行）</td></tr>
+<tr><td>② 相手の業務を体験する</td><td><a href="ch04.html#br11">第4章 4.1.1 現状の把握</a></td></tr>
+<tr><td>③ ペインをつかむ</td><td><a href="ch04.html#br12">第4章 4.1.2 問題・課題の抽出</a></td></tr>
+<tr><td>④ ビジネスとして成立するか</td><td><a href="ch06.html#rm3">第6章 RM.3.7 投資効果分析</a>／<a href="ch04.html#br23">第4章 4.2.3 優先順位付け</a></td></tr>
+</table></div>
+<p>あなたの現場なら、4つの問いのうち、どれがいちばん抜けやすいでしょうか。要件定義を始める前に、チームで一度話してみてください。</p>
+
+<div class="done-box"><button type="button" class="btn" data-done hidden>このページを読み終えた</button></div><nav class="pager" aria-label="前後のページ"><a class="pager-prev" href="ch07.html"><small>前へ</small>7　主要ドキュメント（DD）</a><a class="pager-next" href="review.html"><small>次へ</small>総まとめ：復習クイズ</a></nav>
+</main>
+</div>
+<footer class="site-footer">
+<p>このサイトは、独立行政法人情報処理推進機構（IPA）が公開する『ユーザのための要件定義ガイド 第2版』を読み進めるための<strong>非公式の副読本</strong>です。IPAとは関係がありません。内容はこのサイト作成者による要約・言い換えで、原典の記述と異なる場合があります。正確な内容は必ず<a href="https://www.ipa.go.jp/archive/publish/tn20191220.html">原典（IPAの公開ページ）</a>でご確認ください。文中の「p.◯◯」は原典に印刷されているページ番号です（PDFビューアでは＋11ページ目）。</p>
+</footer>
+<script src="assets/quiz.js" defer></script>
+</body>
+</html>
